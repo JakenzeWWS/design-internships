@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T10:28:10.012Z",
+  "updated_at": "2026-11-28T18:59:05.200Z",
   "live": true,
-  "count": 403,
+  "count": 405,
   "sources": [
     {
       "name": "hh.kz",
@@ -57,12 +57,12 @@
     {
       "name": "Telegram @designhunters",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 10
+      "count": 7
     },
     {
       "name": "Telegram @designbirzha",
@@ -97,7 +97,7 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 90
+      "count": 94
     },
     {
       "name": "We Work Remotely",
@@ -141,6 +141,169 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "him-https://himalayas.app/companies/emcd/jobs/design-lead",
+      "title": "Design Lead",
+      "company": "EMCD",
+      "logo": "https://cdn-images.himalayas.app/s1vxwh3bzaiyhbpe3g3bpav8537p",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T15:23:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/emcd/jobs/design-lead?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000169469",
+      "title": "Middle Golang Разработчик",
+      "company": "Базис",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/259/9/logo/medium_1f238124c5f4f2b6dfbc1a19bdc572c3.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T14:42:38.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169469",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000166751",
+      "title": "Ведущий Python-разработчик",
+      "company": "Лига Цифровой Экономики",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T14:27:10.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000166751",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000167935",
+      "title": "Oracle developer (+Vue+C#)",
+      "company": "SM Lab",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/170/007/741/logo/medium_97823adb689b9853f963b306bd348fbc.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T13:35:22.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000167935",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend",
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169586",
+      "title": "Golang разработчик (с опытом в PHP)",
+      "company": "Employ City",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/123/7/logo/medium_e0b49d3a11ec856ea01a6ff6f6b8aa09.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T12:27:19.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169586",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169585",
+      "title": "Fullstack-разработчик (Golang+React)",
+      "company": "Employ City",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/123/7/logo/medium_e0b49d3a11ec856ea01a6ff6f6b8aa09.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T12:27:18.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169585",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9488",
+      "title": "AI Creative Designer — от 120 000 ₽ + KPI",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T12:00:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9488",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000169581",
+      "title": "Java-разработчик (Junior)",
+      "company": "Лига Цифровой Экономики",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-28T11:27:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://career.habr.com/vacancies/1000169581",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000167746",
       "title": "Fullstack-разработчик ",
@@ -3874,47 +4037,6 @@
       ]
     },
     {
-      "id": "habr-1000169469",
-      "title": "Middle Golang Разработчик",
-      "company": "Базис",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/259/9/logo/medium_1f238124c5f4f2b6dfbc1a19bdc572c3.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-21T14:27:03.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169469",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000167935",
-      "title": "Oracle developer (+Vue+C#)",
-      "company": "SM Lab",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/170/007/741/logo/medium_97823adb689b9853f963b306bd348fbc.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-21T13:27:30.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000167935",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend",
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9411",
       "title": "Middle UI/UX Designer в MMO эпохи паруса",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -4639,26 +4761,6 @@
       ]
     },
     {
-      "id": "habr-1000166751",
-      "title": "Ведущий Python-разработчик",
-      "company": "Лига Цифровой Экономики",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T14:27:24.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000166751",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9393",
       "title": "Product Designer (Middle+ / Senior)",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -4676,68 +4778,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "habr-1000169586",
-      "title": "Golang разработчик (с опытом в PHP)",
-      "company": "Employ City",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/123/7/logo/medium_e0b49d3a11ec856ea01a6ff6f6b8aa09.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T12:41:48.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169586",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000169585",
-      "title": "Fullstack-разработчик (Golang+React)",
-      "company": "Employ City",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/123/7/logo/medium_e0b49d3a11ec856ea01a6ff6f6b8aa09.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T12:33:47.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169585",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
-      "id": "habr-1000169581",
-      "title": "Java-разработчик (Junior)",
-      "company": "Лига Цифровой Экономики",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T11:02:48.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Junior"
-      ],
-      "url": "https://career.habr.com/vacancies/1000169581",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
