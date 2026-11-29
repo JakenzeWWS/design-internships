@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T00:40:20.503Z",
+  "updated_at": "2026-11-29T08:47:30.065Z",
   "live": true,
-  "count": 405,
+  "count": 404,
   "sources": [
     {
       "name": "hh.kz",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 59
+      "count": 58
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,48 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000168358",
+      "title": "Backend-разработчик BItrix/PHP (cтажер)",
+      "company": "ИТ-компания «Лоция»",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-29T07:28:11.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000168358",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9495",
+      "title": "Альфа-Бизнес ищет Senior Product Designer для программы лояльности предпринимателей.",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-29T06:00:06.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9495",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
     {
       "id": "habr-1000169258",
       "title": "QAA на Java",
@@ -3835,26 +3877,6 @@
       ]
     },
     {
-      "id": "habr-1000168358",
-      "title": "Backend-разработчик BItrix/PHP (cтажер)",
-      "company": "ИТ-компания «Лоция»",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-22T07:27:20.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168358",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designhunters-7847",
       "title": "Middle+ дизайнер",
       "company": "Design Hunters",
@@ -7503,32 +7525,6 @@
       ]
     },
     {
-      "id": "dj-junior-graficheskii-dizainer-too-kopitek-centr-09kn2fm",
-      "title": "Дизайнер",
-      "company": "ТОО \"КопиТек Центр\"",
-      "logo": null,
-      "city": "Kostanay",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-28T00:00:00.000Z",
-      "valid_through": "2026-12-14",
-      "salary": {
-        "from": 85000,
-        "to": 250000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-too-kopitek-centr-09kn2fm",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/micro1/jobs/rust-architect-backend-developer",
       "title": "Rust Architect / Backend Developer",
       "company": "micro1",
@@ -8286,26 +8282,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "tg-it_jobs_kz-399",
-      "title": "Fullstack Developer (Mobile and Server Development)",
-      "company": "IT Jobs (DSML.KZ)",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-09-30T07:04:07.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://t.me/it_jobs_kz/399",
-      "source": "Telegram @it_jobs_kz",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
