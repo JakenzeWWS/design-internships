@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T10:53:43.142Z",
+  "updated_at": "2026-12-03T13:25:59.353Z",
   "live": true,
-  "count": 416,
+  "count": 423,
   "sources": [
     {
       "name": "hh.kz",
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 117
+      "count": 118
     },
     {
       "name": "Telegram @workitkz",
@@ -27,7 +27,7 @@
     {
       "name": "Telegram @itvacancykz",
       "ok": true,
-      "count": 93
+      "count": 94
     },
     {
       "name": "Telegram @itworkkz",
@@ -37,12 +37,12 @@
     {
       "name": "Telegram @it_jobs_kz",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "Telegram @jobkz_1",
       "ok": true,
-      "count": 124
+      "count": 125
     },
     {
       "name": "Telegram @vakankz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "name": "Telegram @designbirzha",
@@ -82,27 +82,27 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 79
+      "count": 74
     },
     {
       "name": "RemoteOK",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 97
+      "count": 94
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 45
+      "count": 48
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,594 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designwork_vacansii-9538",
+      "title": "Дизайнер проекта доставки готовой еды — 70 000 ₽",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T12:00:03.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9538",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000168354",
+      "title": "Разработчик .NET (Стажер)",
+      "company": "ИТ-компания «Лоция»",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T11:56:07.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://career.habr.com/vacancies/1000168354",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-itcom_kz-7807",
+      "title": "Doodocs ищет Go backend-разработчика (Middle+/Senior)",
+      "company": "IT community 🇵🇸",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-03T10:45:21.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itcom_kz/7807",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000170502",
+      "title": "Flutter-разработчик",
+      "company": "hirix",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/842/6/logo/medium_dfb730377a7b7d9094feece9be313f14.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T10:36:17.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170502",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Flutter / cross-platform"
+      ]
+    },
+    {
+      "id": "tg-jobkz_1-23445",
+      "title": "ИИ-дизайнер / Специалист по созданию рекламных креативов",
+      "company": "JobKZ: вакансии / работа в Казахстане",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-03T10:35:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/jobkz_1/23445",
+      "source": "Telegram @jobkz_1",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9537",
+      "title": "Дизайнер / AI-дизайнер в LA ROUTINE",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T10:30:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9537",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000162491",
+      "title": "Стажер Backend-разработчик (Laravel)",
+      "company": "PREAX",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T09:22:36.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://career.habr.com/vacancies/1000162491",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9536",
+      "title": "UX/UI-дизайнер в FOQUZ — 171 000–274 000 ₽",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T09:00:09.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9536",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "tg-itvacancykz-2244",
+      "title": "Go Developer (Middle+/Senior)",
+      "company": "ITvacancy KZ & UZ",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-03T07:36:20.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itvacancykz/2244",
+      "source": "Telegram @itvacancykz",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "wwr-upstart-senior-frontend-software-engineer-personal-loans",
+      "title": "Senior Frontend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T06:04:56.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "wwr-reddit-full-stack-software-engineer-signals",
+      "title": "Full-Stack Software Engineer, Signals",
+      "company": "Reddit",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T06:03:55.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "wwr-mercury-senior-frontend-engineer-design-systems",
+      "title": "Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T06:01:24.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9535",
+      "title": "Бренд сумок и онлайн-изданий LA ROUTINE ищет AI-дизайнера.",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T06:00:11.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9535",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-itvacancykz-2238",
+      "title": "Android Developer (Middle/Senior) в Kaspi.kz !",
+      "company": "ITvacancy KZ & UZ",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-03T04:01:57.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itvacancykz/2238",
+      "source": "Telegram @itvacancykz",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/spotter-labs/jobs/remote-backend-django-engineer-ai-algorithmic-systems-6993091807",
+      "title": "Remote Backend Django Engineer – AI & Algorithmic Systems",
+      "company": "Spotter Labs",
+      "logo": "https://cdn-images.himalayas.app/qb2qvyb10w4wmvtk113wp88iwed4",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T01:22:54.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-backend-django-engineer-ai-algorithmic-systems-6993091807?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289",
+      "title": "Remote FullStack Engineer – React + Django – AI Systems",
+      "company": "Spotter Labs",
+      "logo": "https://cdn-images.himalayas.app/qb2qvyb10w4wmvtk113wp88iwed4",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-03T01:21:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "wwr-zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+      "title": "Web Designer: AI-Native (Mid or Senior)",
+      "company": "ZoomInfo Technologies LLC",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T18:33:15.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+      "source": "We Work Remotely",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "wwr-pinterest-sr-product-designer-measurement-data-ai",
+      "title": "Sr. Product Designer - Measurement, Data, & AI",
+      "company": "Pinterest",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T18:32:58.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+      "source": "We Work Remotely",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "habr-1000169832",
+      "title": "Frontend-разработчик",
+      "company": "Альфа-Деньги",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/504/9/logo/medium_57d31f72752dccc953f19cc4148c1c9f.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T17:29:28.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169832",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "habr-1000169831",
+      "title": "PHP-разработчик",
+      "company": "Альфа-Деньги",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/504/9/logo/medium_57d31f72752dccc953f19cc4148c1c9f.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T17:26:55.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169831",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/hivex/jobs/python-developer-1783009587",
+      "title": "Python developer",
+      "company": "Hivex",
+      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T16:50:18.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/hivex/jobs/python-developer-1783009587?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000170786",
+      "title": "Java-разработчик",
+      "company": "ITK academy",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T14:49:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170786",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000168197",
+      "title": "Go Architect / Solution Architect",
+      "company": "Vital Partners",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T13:52:21.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000168197",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-itcom_kz-7802",
+      "title": "Product-дизайнер в Core-команду Krisha.kz",
+      "company": "IT community 🇵🇸",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-02T12:32:22.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itcom_kz/7802",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-itvacancykz-2236",
+      "title": "Product-дизайнер в Core-команду Krisha.kz",
+      "company": "ITvacancy KZ & UZ",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-02T12:31:03.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itvacancykz/2236",
+      "source": "Telegram @itvacancykz",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9529",
+      "title": "Senior AI Video Creator / Motion Designer — Ultra Luxury",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T12:00:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9529",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000170401",
+      "title": "Senior PHP Developer",
+      "company": "B2B-РТС",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T11:21:26.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170401",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000170384",
+      "title": "Senior LLM Engineer (.NET)",
+      "company": "B2B-РТС",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T11:03:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170384",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000170383",
+      "title": "Teamlead PHP",
+      "company": "B2B-РТС",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T10:59:53.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170383",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000169525",
       "title": "Golang Tech Lead в Корпоративный портал",
@@ -261,6 +849,50 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-senior-motion-dizainer-0wtlb7c",
+      "title": "Senior AI Video Creator / Motion Designer — Ultra Luxury",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "valid_through": "2026-12-24",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/senior-motion-dizainer-0wtlb7c",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-ip-kzdj-1krh2u0",
+      "title": "Графический дизайнер",
+      "company": "ИП KZDJ",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "valid_through": "2026-12-24",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-kzdj-1krh2u0",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -859,28 +1491,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-kalyuzhnaya-aa-17q00rp",
-      "title": "IT-дизайнер",
-      "company": "Калюжная АА",
-      "logo": null,
-      "city": "Кокшетау",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "valid_through": "2026-12-23",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-kalyuzhnaya-aa-17q00rp",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-junior-graficheskii-dizainer-ip-asan-aislu-192bc2i",
       "title": "Графический дизайнер",
       "company": "ИП АСАН АЙСЛУ",
@@ -1105,26 +1715,6 @@
         "mobile"
       ],
       "roles": []
-    },
-    {
-      "id": "habr-1000168741",
-      "title": "Python Developer / AI Engineer (Document Processing)",
-      "company": "AYROSA",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/527/3/logo/medium_394b29c3d0ed81616e93f5a040016f9f.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-30T11:47:17.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168741",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
     },
     {
       "id": "habr-1000170936",
@@ -1453,26 +2043,6 @@
       ]
     },
     {
-      "id": "jcy-157772",
-      "title": "Golang Software Engineer, Commercial Systems",
-      "company": "Canonical",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-30T03:45:31.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems",
-      "source": "Jobicy",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "dj-junior-graficheskii-dizainer-01gnwtj",
       "title": "дизайнер выставочных стендов",
       "company": "Компания не указана",
@@ -1518,6 +2088,28 @@
       ],
       "roles": [
         "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-product-designer-doodocs-ltd-1c29lm7",
+      "title": "Product Designer",
+      "company": "Doodocs Ltd.",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "valid_through": "2026-12-24",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/product-designer-doodocs-ltd-1c29lm7",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
@@ -1786,26 +2378,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000169469",
-      "title": "Middle Golang Разработчик",
-      "company": "Базис",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/259/9/logo/medium_1f238124c5f4f2b6dfbc1a19bdc572c3.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-28T14:42:38.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169469",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -2114,28 +2686,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-ip-damu-trend-1csv73i",
-      "title": "дизайнер-печатник",
-      "company": "ИП Damu-Trend",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-28T00:00:00.000Z",
-      "valid_through": "2026-12-23",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-damu-trend-1csv73i",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract",
       "title": "Sr. Full-Stack Software Engineer | Global, Remote - Contract",
       "company": "Xperteez Technology",
@@ -2173,26 +2723,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/hivex/jobs/flutter-developer-2970208123",
-      "title": "Flutter Developer",
-      "company": "Hivex",
-      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-27T16:53:11.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-2970208123?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Flutter / cross-platform"
       ]
     },
     {
@@ -2720,26 +3250,6 @@
       ]
     },
     {
-      "id": "rok-1138211",
-      "title": "Software Engineer - Backend",
-      "company": "Sardine",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-27T02:41:10.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "source": "RemoteOK",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "dj-motion-dizainer-024961o",
       "title": "Моушн-дизайнер в Thesis — удалённо",
       "company": "Компания не указана",
@@ -2948,26 +3458,6 @@
       ]
     },
     {
-      "id": "habr-1000169400",
-      "title": "Go разработчик",
-      "company": "Лига Цифровой Экономики",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-26T14:43:15.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169400",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9466",
       "title": "Ведущий бродкаст-дизайнер на ТНТ.",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -2987,70 +3477,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000168354",
-      "title": "Разработчик .NET (Стажер)",
-      "company": "ИТ-компания «Лоция»",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-26T11:56:12.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://career.habr.com/vacancies/1000168354",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170502",
-      "title": "Flutter-разработчик",
-      "company": "hirix",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/842/6/logo/medium_dfb730377a7b7d9094feece9be313f14.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-26T10:36:13.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170502",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Flutter / cross-platform"
-      ]
-    },
-    {
-      "id": "habr-1000162491",
-      "title": "Стажер Backend-разработчик (Laravel)",
-      "company": "PREAX",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-26T09:22:32.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://career.habr.com/vacancies/1000162491",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -3378,86 +3804,6 @@
       ]
     },
     {
-      "id": "habr-1000169832",
-      "title": "Frontend-разработчик",
-      "company": "Альфа-Деньги",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/504/9/logo/medium_57d31f72752dccc953f19cc4148c1c9f.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T17:29:30.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169832",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "habr-1000169831",
-      "title": "PHP-разработчик",
-      "company": "Альфа-Деньги",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/504/9/logo/medium_57d31f72752dccc953f19cc4148c1c9f.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T17:26:54.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169831",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170786",
-      "title": "Java-разработчик",
-      "company": "ITK academy",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T14:49:02.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170786",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000168197",
-      "title": "Go Architect / Solution Architect",
-      "company": "Vital Partners",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T13:52:18.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168197",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9454",
       "title": "Графический дизайнер печатных изданий в Blessed Mess",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -3478,26 +3824,6 @@
       ]
     },
     {
-      "id": "habr-1000170401",
-      "title": "Senior PHP Developer",
-      "company": "B2B-РТС",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T11:21:38.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170401",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-itcom_kz-7750",
       "title": "Senior Backend Engineer в Peec",
       "company": "IT community 🇵🇸",
@@ -3510,46 +3836,6 @@
       "tags": [],
       "url": "https://t.me/itcom_kz/7750",
       "source": "Telegram @itcom_kz",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170384",
-      "title": "Senior LLM Engineer (.NET)",
-      "company": "B2B-РТС",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T11:03:55.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170384",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170383",
-      "title": "Teamlead PHP",
-      "company": "B2B-РТС",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/004/1/logo/medium_f621f38bdcdc5d4e405a470311d415a9.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T10:59:57.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170383",
-      "source": "Habr Career",
       "dirs": [
         "web"
       ],
@@ -4527,46 +4813,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-luiza-m-jasmine-studio-1v6ws2x",
-      "title": "Графический дизайнер в рекламном агентстве",
-      "company": "Луиза М. (Jasmine Studio)",
-      "logo": null,
-      "city": "Semey",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-23T00:00:00.000Z",
-      "valid_through": "2026-12-18",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-luiza-m-jasmine-studio-1v6ws2x",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "wwr-gemini-senior-software-engineer-predictions-mobile",
-      "title": "Senior Software Engineer, Predictions (Mobile)",
-      "company": "Gemini",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-22T18:31:57.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-predictions-mobile",
-      "source": "We Work Remotely",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": []
-    },
-    {
       "id": "tg-designwork_vacansii-9424",
       "title": "Графический / веб-дизайнер в штат проекта из Дубая",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -5400,26 +5646,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/opinov8/jobs/senior-full-stack-engineer-net-react-ai-services",
-      "title": "Senior Full Stack Engineer (.NET/React) - AI Services",
-      "company": "Opinov8",
-      "logo": "https://cdn-images.himalayas.app/6jll464vxmzgxd9w64cl2vc9qff5",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T16:40:48.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/opinov8/jobs/senior-full-stack-engineer-net-react-ai-services?utm_source=api",
       "source": "Himalayas",
       "dirs": [
         "web"
@@ -6908,26 +7134,6 @@
       ]
     },
     {
-      "id": "wwr-secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-      "title": "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
-      "company": "Secure Privacy",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-05T12:39:27.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
       "id": "tg-workitkz-7889",
       "title": "Java Backend Developer (Middle+/Senior)",
       "company": "НАО \"\"Фонд социального медицинского страхования\"\"",
@@ -7170,46 +7376,6 @@
       ]
     },
     {
-      "id": "habr-1000168764",
-      "title": "Python Developer Lead",
-      "company": "Strikt",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/606/8/logo/medium_2a531cb643fbf47974a7a1c34fefa530.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-02T13:56:54.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168764",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000169540",
-      "title": "Full Stack Developer (Flutter+NestJS, Web + Mobile) в project ×",
-      "company": "Project ×",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/793/5/logo/medium_2e643297c331b067de8a4e268ef9fa25.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-02T13:01:33.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169540",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Flutter / cross-platform"
-      ]
-    },
-    {
       "id": "tg-itcom_kz-7590",
       "title": "Google открывает набор на оплачиваемую стажировку в США для студентов со всего мира!",
       "company": "IT community 🇵🇸",
@@ -7351,26 +7517,6 @@
       ],
       "roles": [
         "Frontend"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/hivex/jobs/python-developer-1783009587",
-      "title": "Python developer",
-      "company": "Hivex",
-      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-01T12:20:22.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/hivex/jobs/python-developer-1783009587?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
