@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T00:58:54.495Z",
+  "updated_at": "2026-12-05T09:04:20.599Z",
   "live": true,
-  "count": 424,
+  "count": 433,
   "sources": [
     {
       "name": "hh.kz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "name": "Telegram @designbirzha",
@@ -87,22 +87,22 @@
     {
       "name": "RemoteOK",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 9
+      "count": 13
     },
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 91
+      "count": 93
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 53
+      "count": 51
     },
     {
       "name": "Working Nomads",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 47
+      "count": 52
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,188 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designwork_vacansii-9555",
+      "title": "«Альфа Среда» ищет дизайнера тактильной продукции.",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-05T08:00:11.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9555",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "wwr-lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Senior GRC & Customer Trust Engineer",
+      "company": "Lattice",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T06:02:41.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-158982",
+      "title": "English to Maltese Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T03:09:24.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "jcy-158980",
+      "title": "English to Lao Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T03:08:52.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "jcy-158954",
+      "title": "Python Software Engineer - Ubuntu Hardware Certification Team",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T03:08:26.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/158954-python-software-engineer-ubuntu-hardware-certification-team",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-158952",
+      "title": "Python Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T03:08:22.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/158952-python-software-engineer-commercial-systems",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-149974",
+      "title": "Senior Software Engineer - Python/MongoDB",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T03:04:50.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/149974-senior-software-engineer-python-mongodb",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
+      "title": "Sr. Full-Stack Software Engineer, Remote- Contract",
+      "company": "Xperteez Technology",
+      "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T01:51:55.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/vame-ltd/jobs/ecommerce-graphic-designer",
+      "title": "Ecommerce Graphic Designer",
+      "company": "VAme Ltd",
+      "logo": "https://cdn-images.himalayas.app/f36pb6ceb9c77jmv55fygbyqx82c",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-05T00:21:16.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/vame-ltd/jobs/ecommerce-graphic-designer?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
     {
       "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241",
       "title": "Sr. Full-Stack Software Engineer | Remote - Contract",
@@ -162,7 +344,7 @@
       ]
     },
     {
-      "id": "wwr-gitlab-backendengineer-source-code-repository-services-ruby",
+      "id": "wwr-gitlab-backendengineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
       "company": "GitLab",
       "logo": null,
@@ -172,7 +354,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -182,7 +364,7 @@
       ]
     },
     {
-      "id": "wwr-mercury-senior-product-designer-cards-credit",
+      "id": "wwr-mercury-senior-product-designer-cards-credit?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior Product Designer - Cards & Credit",
       "company": "Mercury",
       "logo": null,
@@ -192,7 +374,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -202,7 +384,7 @@
       ]
     },
     {
-      "id": "wwr-reddit-front-end-software-engineer-consumer-engineering",
+      "id": "wwr-reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "title": "Front End Software Engineer, Consumer Engineering",
       "company": "Reddit",
       "logo": null,
@@ -212,7 +394,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -326,7 +508,7 @@
       ]
     },
     {
-      "id": "wwr-lemon-io-senior-net-developer",
+      "id": "wwr-lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior .NET Developer",
       "company": "Lemon.io",
       "logo": null,
@@ -336,7 +518,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -646,7 +828,7 @@
       ]
     },
     {
-      "id": "wwr-airbnb-staff-ios-engineer-app-foundation",
+      "id": "wwr-airbnb-staff-ios-engineer-app-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Staff iOS Engineer, App Foundation",
       "company": "Airbnb",
       "logo": null,
@@ -656,7 +838,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "mobile"
@@ -686,6 +868,24 @@
       ]
     },
     {
+      "id": "rok-1138549",
+      "title": "Staff Engineer, Mobile",
+      "company": "Healthie",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T05:40:10.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "source": "RemoteOK",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": []
+    },
+    {
       "id": "jcy-158600",
       "title": "Juju Software Engineer (Go)",
       "company": "Canonical",
@@ -703,6 +903,28 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-junior-graficheskii-dizainer-too-suvenir-master-0ebnnqm",
+      "title": "Дизайнер",
+      "company": "ТОО \"Сувенир Мастер\"",
+      "logo": null,
+      "city": "Pavlodar",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-too-suvenir-master-0ebnnqm",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -726,7 +948,7 @@
       ]
     },
     {
-      "id": "wwr-reddit-senior-backend-engineer-compliance-engineering",
+      "id": "wwr-reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Backend Engineer, Compliance Engineering",
       "company": "Reddit",
       "logo": null,
@@ -736,7 +958,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -746,7 +968,7 @@
       ]
     },
     {
-      "id": "wwr-reddit-senior-android-software-engineer-consumer-engineering",
+      "id": "wwr-reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Android Software Engineer, Consumer Engineering",
       "company": "Reddit",
       "logo": null,
@@ -756,7 +978,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "mobile"
@@ -766,7 +988,7 @@
       ]
     },
     {
-      "id": "wwr-mercury-senior-full-stack-engineer",
+      "id": "wwr-mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Full-Stack Engineer",
       "company": "Mercury",
       "logo": null,
@@ -776,7 +998,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -1056,7 +1278,7 @@
       ]
     },
     {
-      "id": "wwr-reddit-full-stack-software-engineer-signals",
+      "id": "wwr-reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Full-Stack Software Engineer, Signals",
       "company": "Reddit",
       "logo": null,
@@ -1066,7 +1288,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -1076,7 +1298,7 @@
       ]
     },
     {
-      "id": "wwr-mercury-senior-frontend-engineer-design-systems",
+      "id": "wwr-mercury-senior-frontend-engineer-design-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Frontend Engineer - Design Systems",
       "company": "Mercury",
       "logo": null,
@@ -1086,7 +1308,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -1222,7 +1444,7 @@
       ]
     },
     {
-      "id": "wwr-zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+      "id": "wwr-zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "title": "Web Designer: AI-Native (Mid or Senior)",
       "company": "ZoomInfo Technologies LLC",
       "logo": null,
@@ -1232,7 +1454,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -1242,7 +1464,7 @@
       ]
     },
     {
-      "id": "wwr-pinterest-sr-product-designer-measurement-data-ai",
+      "id": "wwr-pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Sr. Product Designer - Measurement, Data, & AI",
       "company": "Pinterest",
       "logo": null,
@@ -1252,7 +1474,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -1544,26 +1766,6 @@
       ]
     },
     {
-      "id": "jcy-158296",
-      "title": "Golang System Software Engineer - Containers / Virtualisation",
-      "company": "Canonical",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-02T03:15:45.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://jobicy.com/jobs/158296-golang-system-software-engineer-containers-virtualisation",
-      "source": "Jobicy",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "dj-graficheskii-dizainer-too-comrun-0qzvipa",
       "title": "Графический дизайнер",
       "company": "ТОО COMRUN",
@@ -1608,7 +1810,7 @@
       ]
     },
     {
-      "id": "wwr-gitlab-backend-engineer-go-primitives-workflow-engine",
+      "id": "wwr-gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Backend Engineer (Go), Primitives: Workflow Engine",
       "company": "GitLab",
       "logo": null,
@@ -1618,7 +1820,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -1628,7 +1830,7 @@
       ]
     },
     {
-      "id": "wwr-dropbox-product-designer-1",
+      "id": "wwr-dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Product Designer",
       "company": "Dropbox",
       "logo": null,
@@ -1638,7 +1840,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -2039,7 +2241,7 @@
       ]
     },
     {
-      "id": "wwr-metamask-product-designer-money",
+      "id": "wwr-metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Product Designer, Money",
       "company": "MetaMask",
       "logo": null,
@@ -2049,7 +2251,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -2059,7 +2261,7 @@
       ]
     },
     {
-      "id": "wwr-maven-clinic-staff-software-engineer-backend-engineering",
+      "id": "wwr-maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Staff Software Engineer, Backend Engineering",
       "company": "Maven Clinic",
       "logo": null,
@@ -2069,7 +2271,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -2099,6 +2301,28 @@
       ]
     },
     {
+      "id": "dj-junior-graficheskii-dizainer-too-prof-print-0uzl1z8",
+      "title": "Дизайнер",
+      "company": "ТОО \"PROF PRINT\"",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-too-prof-print-0uzl1z8",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "dj-ux-ui-dizainer-too-webservise-14xhj3l",
       "title": "UI/UX дизайнер",
       "company": "ТОО \"WebServiсe\"",
@@ -2118,6 +2342,54 @@
       ],
       "roles": [
         "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-junior-graficheskii-dizainer-ip-asan-aislu-192bc2i",
+      "title": "Графический дизайнер",
+      "company": "ИП АСАН АЙСЛУ",
+      "logo": null,
+      "city": "Karaganda",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-ip-asan-aislu-192bc2i",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-oi-qaragai-1hs90d4",
+      "title": "Графический дизайнер",
+      "company": "ТОО \"Oi-Qaragai\"",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": {
+        "from": 220000,
+        "to": 300000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-oi-qaragai-1hs90d4",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -2545,7 +2817,7 @@
       ]
     },
     {
-      "id": "wwr-maven-clinic-senior-software-engineer-backend-engineering",
+      "id": "wwr-maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Software Engineer, Backend Engineering",
       "company": "Maven Clinic",
       "logo": null,
@@ -2555,7 +2827,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -2565,7 +2837,7 @@
       ]
     },
     {
-      "id": "wwr-upstart-senior-backend-software-engineer-personal-loans",
+      "id": "wwr-upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Backend Software Engineer, Personal Loans",
       "company": "Upstart",
       "logo": null,
@@ -2575,7 +2847,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -3204,26 +3476,6 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract",
-      "title": "🌍 Sr. Full-Stack Software Engineer, Remote- Contract",
-      "company": "Xperteez Technology",
-      "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-28T00:20:32.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote",
       "title": "Graphic and Editorial Design Expert, Remote",
       "company": "Xperteez Technology",
@@ -3236,6 +3488,28 @@
       "tags": [],
       "url": "https://himalayas.app/companies/xperteez-technology/jobs/graphic-and-editorial-design-expert-remote?utm_source=api",
       "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-ip-damu-trend-1csv73i",
+      "title": "дизайнер-печатник",
+      "company": "ИП Damu-Trend",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-damu-trend-1csv73i",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -3264,7 +3538,7 @@
       ]
     },
     {
-      "id": "wwr-customer-io-staff-software-engineer-backend",
+      "id": "wwr-customer-io-staff-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Staff Software Engineer, Backend",
       "company": "Customer.io",
       "logo": null,
@@ -3274,7 +3548,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -3506,7 +3780,7 @@
       ]
     },
     {
-      "id": "wwr-affirm-content-designer-ii",
+      "id": "wwr-affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Content Designer II",
       "company": "Affirm",
       "logo": null,
@@ -3516,7 +3790,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -3620,32 +3894,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://designjobs.kz/jobs/motion-dizainer-024961o",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-too-kazahskii-nauchno-issledovatelskii-i-proektnyi-institu-0304ekd",
-      "title": "графический дизайнер",
-      "company": "ТОО \"Казахский Научно-исследовательский и проектный институт материальной культуры\"",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "valid_through": "2026-12-19",
-      "salary": {
-        "from": 382000,
-        "to": 400000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-kazahskii-nauchno-issledovatelskii-i-proektnyi-institu-0304ekd",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -3900,7 +4148,7 @@
       ]
     },
     {
-      "id": "wwr-zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
+      "id": "wwr-zoominfo-technologies-llc-senior-software-engineer-java-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Software Engineer  (Java)- US Remote",
       "company": "ZoomInfo Technologies LLC",
       "logo": null,
@@ -3910,35 +4158,13 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "wwr-pinterest-product-design-intern-usa",
-      "title": "Product Design Intern (USA)",
-      "company": "Pinterest",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-26T06:01:37.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-product-design-intern-usa",
-      "source": "We Work Remotely",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -3984,7 +4210,7 @@
       ]
     },
     {
-      "id": "wwr-abnormal-software-engineer-i-backend",
+      "id": "wwr-abnormal-software-engineer-i-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Software Engineer I - Backend",
       "company": "Abnormal",
       "logo": null,
@@ -3994,7 +4220,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -4277,7 +4503,7 @@
       ]
     },
     {
-      "id": "wwr-customer-io-senior-software-engineer-backend",
+      "id": "wwr-customer-io-senior-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Software Engineer, Backend",
       "company": "Customer.io",
       "logo": null,
@@ -4287,7 +4513,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -4340,34 +4566,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "dj-junior-graficheskii-dizainer-asel-n-narlen-0h6ugou",
-      "title": "Младший дизайнер",
-      "company": "Асель Н. (Narlen)",
-      "logo": null,
-      "city": "Shymkent",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-25T00:00:00.000Z",
-      "valid_through": "2026-12-18",
-      "salary": {
-        "from": 250000,
-        "to": 250000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [
-        "Junior"
-      ],
-      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-asel-n-narlen-0h6ugou",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     },
     {
@@ -4556,7 +4754,7 @@
       ]
     },
     {
-      "id": "wwr-airbnb-senior-mobile-software-engineer-quality-engineering",
+      "id": "wwr-airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Mobile Software Engineer, Quality Engineering",
       "company": "Airbnb",
       "logo": null,
@@ -4566,7 +4764,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "mobile"
@@ -4574,7 +4772,7 @@
       "roles": []
     },
     {
-      "id": "wwr-stripe-backend-engineer-developer-end-user-experience-platform",
+      "id": "wwr-stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Backend Engineer, Developer & End-user Experience Platform",
       "company": "Stripe",
       "logo": null,
@@ -4584,7 +4782,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -4690,28 +4888,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/senior-ai-dizainer-stada-group-0swg0ih",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-too-agentstvo-ez-solutions-1l0a016",
-      "title": "Графический дизайнер",
-      "company": "ТОО \"Агентство EZ Solutions\"",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "valid_through": "2026-12-16",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-agentstvo-ez-solutions-1l0a016",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -4865,7 +5041,7 @@
       ]
     },
     {
-      "id": "wwr-affirm-analytics-lead-full-stack-1",
+      "id": "wwr-affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Analytics Lead, Full Stack",
       "company": "Affirm",
       "logo": null,
@@ -4875,7 +5051,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -4885,7 +5061,7 @@
       ]
     },
     {
-      "id": "wwr-elation-health-senior-or-staff-product-designer",
+      "id": "wwr-elation-health-senior-or-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior OR Staff Product Designer",
       "company": "Elation Health",
       "logo": null,
@@ -4895,7 +5071,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -4905,7 +5081,7 @@
       ]
     },
     {
-      "id": "wwr-upstart-frontend-software-engineer-personal-loans",
+      "id": "wwr-upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "title": "Frontend Software Engineer, Personal Loans",
       "company": "Upstart",
       "logo": null,
@@ -4915,7 +5091,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-frontend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -4968,50 +5144,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "dj-junior-graficheskii-dizainer-ip-demyanov-0own6kf",
-      "title": "Дизайнер",
-      "company": "ИП Демьянов",
-      "logo": null,
-      "city": "Karaganda",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-23T00:00:00.000Z",
-      "valid_through": "2026-12-15",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-ip-demyanov-0own6kf",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-too-bbdo-ca-13myjjy",
-      "title": "Графический дизайнер",
-      "company": "ТОО \"ББДО ЦА\"",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-23T00:00:00.000Z",
-      "valid_through": "2026-12-15",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-bbdo-ca-13myjjy",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     },
     {
@@ -5097,26 +5229,6 @@
       ]
     },
     {
-      "id": "wwr-gitlab-backend-engineer-ruby-plan-spec-driven-development-1",
-      "title": "Backend Engineer (Ruby), Plan: Spec-Driven Development",
-      "company": "GitLab",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-22T06:02:04.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-plan-spec-driven-development-1",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "dj-veb-dizainer-05qdgk8",
       "title": "Графический / веб-дизайнер в штат проекта из Дубая",
       "company": "Компания не указана",
@@ -5139,7 +5251,7 @@
       ]
     },
     {
-      "id": "wwr-gitlab-backend-engineer-ruby-ai-engineering-ai-catalog",
+      "id": "wwr-gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
       "company": "GitLab",
       "logo": null,
@@ -5149,7 +5261,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5159,7 +5271,7 @@
       ]
     },
     {
-      "id": "wwr-gitlab-backend-engineer-python-ai-engineering-agent-foundations",
+      "id": "wwr-gitlab-backend-engineer-python-ai-engineering-agent-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
       "company": "GitLab",
       "logo": null,
@@ -5169,7 +5281,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-python-ai-engineering-agent-foundations",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-python-ai-engineering-agent-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5179,7 +5291,7 @@
       ]
     },
     {
-      "id": "wwr-gusto-inc-staff-product-designer",
+      "id": "wwr-gusto-inc-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Staff Product Designer",
       "company": "Gusto, Inc.",
       "logo": null,
@@ -5189,7 +5301,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -5339,7 +5451,7 @@
       ]
     },
     {
-      "id": "wwr-ritual-frontend-engineer",
+      "id": "wwr-ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Frontend Engineer",
       "company": "Ritual",
       "logo": null,
@@ -5349,7 +5461,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5359,7 +5471,7 @@
       ]
     },
     {
-      "id": "wwr-smartsheet-software-engineer-ii-full-stack-remote-eligible",
+      "id": "wwr-smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Software Engineer II - Full Stack (Remote Eligible)",
       "company": "Smartsheet",
       "logo": null,
@@ -5369,7 +5481,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5423,7 +5535,7 @@
       ]
     },
     {
-      "id": "wwr-postscript-senior-software-engineer-full-stack-80-backend",
+      "id": "wwr-postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Software Engineer, Full Stack (80% backend)",
       "company": "Postscript",
       "logo": null,
@@ -5433,7 +5545,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend",
+      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5589,7 +5701,7 @@
       ]
     },
     {
-      "id": "wwr-postscript-senior-fullstack-engineer-customer-context",
+      "id": "wwr-postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Fullstack Engineer, Customer Context",
       "company": "Postscript",
       "logo": null,
@@ -5599,7 +5711,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context",
+      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5701,7 +5813,7 @@
       ]
     },
     {
-      "id": "wwr-tebra-product-designer",
+      "id": "wwr-tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Product Designer",
       "company": "Tebra",
       "logo": null,
@@ -5711,7 +5823,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -5903,7 +6015,7 @@
       ]
     },
     {
-      "id": "wwr-lemon-io-senior-react-full-stack-developer-8",
+      "id": "wwr-lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
       "logo": null,
@@ -5913,7 +6025,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -5943,7 +6055,7 @@
       ]
     },
     {
-      "id": "wwr-proxify-ab-senior-fullstack-developer-react-js-node-js-6",
+      "id": "wwr-proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Senior Fullstack Developer (React.js / Node.js)",
       "company": "Proxify AB",
       "logo": null,
@@ -5953,7 +6065,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -6085,32 +6197,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-ip-soboleva-0rgchux",
-      "title": "Графический дизайнер",
-      "company": "ИП СОБОЛЕВА",
-      "logo": null,
-      "city": "Кокшетау",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "valid_through": "2026-12-25",
-      "salary": {
-        "from": 100000,
-        "to": 180000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-soboleva-0rgchux",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "tg-designkziskra-2594",
       "title": "Мы ищем Senior дизайнера в команду креативного агентства SEED.",
       "company": "Дизайн вакансии | Казахстан | Iskra Station",
@@ -6188,6 +6274,28 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-ai-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-itx-aitiks-06tv2vr",
+      "title": "Дизайнер с ИИ-инструментами",
+      "company": "Товарищество с ограниченной ответственностью ITX (Айтикс)",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-18T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ai-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-itx-aitiks-06tv2vr",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -6807,7 +6915,7 @@
       ]
     },
     {
-      "id": "wwr-koru-ux-design-llp-sr-ux-researcher-uxr-2-112026",
+      "id": "wwr-koru-ux-design-llp-sr-ux-researcher-uxr-2-112026?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Sr. UX Researcher (UXR-2-112026)",
       "company": "Koru UX Design LLP",
       "logo": null,
@@ -6817,7 +6925,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/koru-ux-design-llp-sr-ux-researcher-uxr-2-112026",
+      "url": "https://weworkremotely.com/remote-jobs/koru-ux-design-llp-sr-ux-researcher-uxr-2-112026?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -7072,6 +7180,28 @@
       ]
     },
     {
+      "id": "dj-ux-ui-dizainer-1hxelgf",
+      "title": "Продуктовый дизайнер UI/UX",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-09T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-1hxelgf",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "him-https://himalayas.app/companies/healthhue/jobs/senior-graphic-designer",
       "title": "Senior Graphic Designer",
       "company": "Health Hue Digital",
@@ -7217,7 +7347,7 @@
       ]
     },
     {
-      "id": "wwr-opentrain-ai-full-stack-engineer",
+      "id": "wwr-opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "title": "Full-Stack Engineer",
       "company": "OpenTrain AI",
       "logo": null,
@@ -7227,7 +7357,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -7301,7 +7431,29 @@
       ]
     },
     {
-      "id": "wwr-breakthrough-design-group-senior-creative-web-designer",
+      "id": "dj-middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
+      "title": "Middle UX/UI Designer",
+      "company": "TOO \"Dream Digital\"",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-06T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "wwr-breakthrough-design-group-senior-creative-web-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior Creative & Web Designer",
       "company": "Breakthrough Design Group",
       "logo": null,
@@ -7311,7 +7463,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/breakthrough-design-group-senior-creative-web-designer",
+      "url": "https://weworkremotely.com/remote-jobs/breakthrough-design-group-senior-creative-web-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -7546,26 +7698,6 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/emcd/jobs/go-developer-fintech-crypto",
-      "title": "Go Developer (fintech/crypto)",
-      "company": "EMCD",
-      "logo": "https://cdn-images.himalayas.app/s1vxwh3bzaiyhbpe3g3bpav8537p",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-01T12:21:04.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/emcd/jobs/go-developer-fintech-crypto?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/hivex/jobs/senior-ai-python-developer-584900448",
       "title": "Senior AI Python Developer",
       "company": "Hivex",
@@ -7637,26 +7769,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://himalayas.app/companies/hivex/jobs/ai-python-jambonz-or-vapi-developer-3725261180?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357",
-      "title": "PHP (Laravel) developer",
-      "company": "Hivex",
-      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-01T12:20:19.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357?utm_source=api",
       "source": "Himalayas",
       "dirs": [
         "web"
@@ -7806,6 +7918,26 @@
       ]
     },
     {
+      "id": "him-https://himalayas.app/companies/hivex/jobs/java-developer-3565059066",
+      "title": "Java developer",
+      "company": "Hivex",
+      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-01T12:19:58.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/hivex/jobs/java-developer-3565059066?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
       "id": "dj-senior-ux-ui-dizainer-pixel-chain-1whwfez",
       "title": "Senior UI/UX Designer | Kazakhstan relocate to UAE",
       "company": "Pixel Chain",
@@ -7845,28 +7977,6 @@
       ],
       "roles": [
         "Flutter / cross-platform"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-1rk13sp",
-      "title": "Продуктовый дизайнер UI/UX",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-31T00:00:00.000Z",
-      "valid_through": "2026-12-25",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-1rk13sp",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -7970,6 +8080,28 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-ux-ui-dizainer-0m0tnsd",
+      "title": "UI/UX дизайнер",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-10-30T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-0m0tnsd",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
@@ -8117,7 +8249,7 @@
       ]
     },
     {
-      "id": "wwr-cambridge-information-group-inc-front-end-developer",
+      "id": "wwr-cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "title": "Front-End Developer",
       "company": "Cambridge Information Group Inc",
       "logo": null,
@@ -8127,7 +8259,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
+      "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "web"
@@ -8307,7 +8439,7 @@
       ]
     },
     {
-      "id": "wwr-cata-kor-graphic-designer",
+      "id": "wwr-cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Graphic Designer",
       "company": "Cata-Kor",
       "logo": null,
@@ -8317,7 +8449,7 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
+      "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
@@ -8384,6 +8516,28 @@
       ],
       "roles": [
         "Fullstack"
+      ]
+    },
+    {
+      "id": "dj-product-designer-higgsfield-17ojp31",
+      "title": "Product Designer (Product Growth)",
+      "company": "Higgsfield AI",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-10-21T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/product-designer-higgsfield-17ojp31",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
@@ -8689,7 +8843,7 @@
       ]
     },
     {
-      "id": "wwr-contra-senior-3d-designer",
+      "id": "wwr-contra-senior-3d-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior 3D Designer",
       "company": "Contra",
       "logo": null,
@@ -8699,13 +8853,35 @@
       "salary": null,
       "format": "Remote",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/contra-senior-3d-designer",
+      "url": "https://weworkremotely.com/remote-jobs/contra-senior-3d-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "source": "We Work Remotely",
       "dirs": [
         "design"
       ],
       "roles": [
         "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-ux-ui-dizainer-01j4t53",
+      "title": "UX/UI Designer",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-09-23T00:00:00.000Z",
+      "valid_through": "2026-12-26",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-01j4t53",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
