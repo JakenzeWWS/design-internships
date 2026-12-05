@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:59:37.837Z",
+  "updated_at": "2026-12-05T00:58:54.495Z",
   "live": true,
   "count": 424,
   "sources": [
@@ -92,7 +92,7 @@
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "name": "Himalayas",
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 49
+      "count": 53
     },
     {
       "name": "Working Nomads",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 52
+      "count": 47
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,106 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "him-https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241",
+      "title": "Sr. Full-Stack Software Engineer | Remote - Contract",
+      "company": "Xperteez Technology",
+      "logo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T19:10:02.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "wwr-gitlab-backendengineer-source-code-repository-services-ruby",
+      "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T18:33:30.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backendengineer-source-code-repository-services-ruby",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "wwr-mercury-senior-product-designer-cards-credit",
+      "title": "Senior Product Designer - Cards & Credit",
+      "company": "Mercury",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T18:31:55.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
+      "source": "We Work Remotely",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "wwr-reddit-front-end-software-engineer-consumer-engineering",
+      "title": "Front End Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T18:31:55.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "jcy-167463",
+      "title": "Senior Back End Engineer - Sportsbook",
+      "company": "Thrill Labs",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/558bc445cdb0-221.webp",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-04T15:40:34.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "tg-designbirzha-7664",
       "title": "Сколько стоит час дизайнера в 2027 году",
@@ -2018,26 +2118,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term",
-      "title": "Front End Software Engineer (6-Month Fixed Term)",
-      "company": "CENSUS SA",
-      "logo": "https://cdn-images.himalayas.app/8c201mcan68b1sr0cfbq4h3cqgro",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-30T18:04:32.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/census-sa/jobs/front-end-software-engineer-6-month-fixed-term?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
       ]
     },
     {
@@ -6992,28 +7072,6 @@
       ]
     },
     {
-      "id": "dj-ux-ui-dizainer-1hxelgf",
-      "title": "Продуктовый дизайнер UI/UX",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-09T00:00:00.000Z",
-      "valid_through": "2026-12-04",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-1hxelgf",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/healthhue/jobs/senior-graphic-designer",
       "title": "Senior Graphic Designer",
       "company": "Health Hue Digital",
@@ -7240,28 +7298,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "dj-middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
-      "title": "Middle UX/UI Designer",
-      "company": "TOO \"Dream Digital\"",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-06T00:00:00.000Z",
-      "valid_through": "2026-12-04",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -7812,6 +7848,28 @@
       ]
     },
     {
+      "id": "dj-ux-ui-dizainer-1rk13sp",
+      "title": "Продуктовый дизайнер UI/UX",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-10-31T00:00:00.000Z",
+      "valid_through": "2026-12-25",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-1rk13sp",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "tg-workitkz-7877",
       "title": "Python разработчик",
       "company": "KMG DIGITAL",
@@ -7912,28 +7970,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-0m0tnsd",
-      "title": "UI/UX дизайнер",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-30T00:00:00.000Z",
-      "valid_through": "2026-12-04",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-0m0tnsd",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -8351,28 +8387,6 @@
       ]
     },
     {
-      "id": "dj-product-designer-higgsfield-17ojp31",
-      "title": "Product Designer (Product Growth)",
-      "company": "Higgsfield AI",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-21T00:00:00.000Z",
-      "valid_through": "2026-12-04",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/product-designer-higgsfield-17ojp31",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
       "id": "tg-it_jobs_kz-409",
       "title": "Middle Backend Developer (C#)",
       "company": "IT Jobs (DSML.KZ)",
@@ -8692,28 +8706,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-01j4t53",
-      "title": "UX/UI Designer",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-09-23T00:00:00.000Z",
-      "valid_through": "2026-12-04",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-01j4t53",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
