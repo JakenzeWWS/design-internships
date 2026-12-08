@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T21:54:25.875Z",
+  "updated_at": "2026-12-08T07:43:36.207Z",
   "live": true,
-  "count": 427,
+  "count": 440,
   "sources": [
     {
       "name": "hh.kz",
@@ -22,7 +22,7 @@
     {
       "name": "Telegram @workitkz",
       "ok": true,
-      "count": 121
+      "count": 120
     },
     {
       "name": "Telegram @itvacancykz",
@@ -92,17 +92,17 @@
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 14
+      "count": 25
     },
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 87
+      "count": 91
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 54
+      "count": 51
     },
     {
       "name": "Working Nomads",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 43
+      "count": 52
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,186 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "jcy-159606",
+      "title": "Web Developer",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:07:08.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159606-web-developer",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "jcy-159605",
+      "title": "Visual Designer",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:07:06.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159605-visual-designer",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "jcy-159604",
+      "title": "UX Designer - Infrastructure",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:07:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "jcy-159602",
+      "title": "UX Designer - Design systems",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:06:33.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159602-ux-designer-design-systems",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "jcy-159594",
+      "title": "Staff Software Engineer for Identity Management (Go/Golang)",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:06:18.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159594-staff-software-engineer-for-identity-management-go-golang",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-159591",
+      "title": "Software Engineer - Python/Golang - Kubernetes",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:06:12.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159591-software-engineer-python-golang-kubernetes",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-159482",
+      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:04:15.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/159482-senior-software-engineer-python-golang-kubernetes",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-154773",
+      "title": "Senior Product Designer, Design Systems",
+      "company": "DuckDuckGo",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2021/11/ab8415dd5798a360323ce06beaf30c35.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-08T03:03:43.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
+      "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator",
+      "title": "2D UI Motion Designer / Spine Animator",
+      "company": "iLogos Game Studios",
+      "logo": "https://cdn-images.himalayas.app/a2h12d2uwghdrsw96ohte7r3ukbm",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-07T20:16:44.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/ilogos-game-studios/jobs/2d-ui-motion-designer-spine-animator?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
     {
       "id": "wwr-keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior Graphic Designer",
@@ -786,6 +966,54 @@
       ]
     },
     {
+      "id": "dj-motion-dizainer-sonderads-11ogqkw",
+      "title": "Motion Designer",
+      "company": "SonderAds",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/motion-dizainer-sonderads-11ogqkw",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-ux-ui-dizainer-too-bts-digital-1v95mho",
+      "title": "Ux/Ui Designer",
+      "company": "ТОО \"BTS DIGITAL\"",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": {
+        "from": 300000,
+        "to": 400000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-too-bts-digital-1v95mho",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "wwr-upstart-senior-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Senior Product Designer, Growth",
       "company": "Upstart",
@@ -1025,46 +1253,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "jcy-167617",
-      "title": "Senior Backend Software Engineer",
-      "company": "Amplemarket",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/2e1ad8841623-221.webp",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-06T04:08:02.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2",
-      "source": "Jobicy",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "jcy-158978",
-      "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/83c40f94-221.webp",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-06T03:14:51.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://jobicy.com/jobs/158978-english-to-kyrgyz-review-lead-for-ui-marketing-product-content",
-      "source": "Jobicy",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -1350,26 +1538,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "wwr-lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "title": "Senior GRC & Customer Trust Engineer",
-      "company": "Lattice",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-05T06:02:41.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -2307,26 +2475,6 @@
       ]
     },
     {
-      "id": "wwr-mercury-senior-frontend-engineer-design-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "title": "Senior Frontend Engineer - Design Systems",
-      "company": "Mercury",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-03T06:01:24.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9535",
       "title": "Бренд сумок и онлайн-изданий LA ROUTINE ищет AI-дизайнера.",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -2453,18 +2601,20 @@
       ]
     },
     {
-      "id": "wwr-zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "title": "Web Designer: AI-Native (Mid or Senior)",
-      "company": "ZoomInfo Technologies LLC",
+      "id": "dj-product-designer-kolesa-group-1susjb1",
+      "title": "Product Designer",
+      "company": "Kolesa Group",
       "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-02T18:33:15.000Z",
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "valid_through": "2026-12-29",
       "salary": null,
-      "format": "Remote",
+      "format": "Office",
       "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "source": "We Work Remotely",
+      "url": "https://designjobs.kz/jobs/product-designer-kolesa-group-1susjb1",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -2554,7 +2704,7 @@
     },
     {
       "id": "tg-itcom_kz-7802",
-      "title": "Product-дизайнер в Core-команду Krisha.kz",
+      "title": "Product- дизайнер в Core-команду Krisha.kz",
       "company": "IT community 🇵🇸",
       "logo": null,
       "city": "",
@@ -2772,6 +2922,28 @@
       ],
       "roles": [
         "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-comrun-0qzvipa",
+      "title": "Графический дизайнер",
+      "company": "ТОО COMRUN",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-comrun-0qzvipa",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -3288,25 +3460,25 @@
       ]
     },
     {
-      "id": "dj-ux-ui-dizainer-too-webservise-14xhj3l",
-      "title": "UI/UX дизайнер",
-      "company": "ТОО \"WebServiсe\"",
+      "id": "dj-junior-graficheskii-dizainer-too-prof-print-0uzl1z8",
+      "title": "Дизайнер",
+      "company": "ТОО \"PROF PRINT\"",
       "logo": null,
-      "city": "Almaty",
+      "city": "Astana",
       "region": "Kazakhstan",
       "published_at": "2026-12-01T00:00:00.000Z",
-      "valid_through": "2026-12-23",
+      "valid_through": "2026-12-29",
       "salary": null,
       "format": "Office",
       "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-too-webservise-14xhj3l",
+      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-too-prof-print-0uzl1z8",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
         "design"
       ],
       "roles": [
-        "UX/UI & product"
+        "Graphic & brand"
       ]
     },
     {
@@ -3322,6 +3494,32 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-ip-asan-aislu-192bc2i",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-oi-qaragai-1hs90d4",
+      "title": "Графический дизайнер",
+      "company": "ТОО \"Oi-Qaragai\"",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": {
+        "from": 220000,
+        "to": 300000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-oi-qaragai-1hs90d4",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -3548,6 +3746,50 @@
       "format": "Remote",
       "tags": [],
       "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-01gnwtj",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-product-designer-doodocs-ltd-1c29lm7",
+      "title": "Product Designer",
+      "company": "Doodocs Ltd.",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/product-designer-doodocs-ltd-1c29lm7",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-verum-payments-limited-1n69r2d",
+      "title": "Frontend Designer",
+      "company": "Verum Payments Limited",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-verum-payments-limited-1n69r2d",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -4132,32 +4374,6 @@
       ]
     },
     {
-      "id": "dj-design-system-dizainer-nao-toraigyrov-universitet-1lwbv89",
-      "title": "Проектирование, редизайн и развитие дизайн-системы цифровых сервисов университета",
-      "company": "НАО \"Торайгыров университет\"",
-      "logo": null,
-      "city": "Pavlodar",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "valid_through": "2026-12-19",
-      "salary": {
-        "from": 220000,
-        "to": 280000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/design-system-dizainer-nao-toraigyrov-universitet-1lwbv89",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9470",
       "title": "Junior Creative / Graphic Designer — Display Traffic & Performance Ads",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -4482,6 +4698,30 @@
       ]
     },
     {
+      "id": "dj-intern-ux-ui-dizainer-too-it-analytics-1ad8vr4",
+      "title": "UI/UX-дизайнер (стажёр)",
+      "company": "ТОО IT Analytics",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-ux-ui-dizainer-too-it-analytics-1ad8vr4",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "tg-designwork_vacansii-9454",
       "title": "Графический дизайнер печатных изданий в Blessed Mess",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -4682,6 +4922,30 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-intern-ux-ui-dizainer-too-alempay-alempei-0fksnuw",
+      "title": "Стажёр UX/UI-дизайнер",
+      "company": "ТОО ALEMPAY (АЛЕМПЭЙ)",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-ux-ui-dizainer-too-alempay-alempei-0fksnuw",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
@@ -5241,47 +5505,27 @@
       ]
     },
     {
-      "id": "dj-junior-graficheskii-dizainer-ip-demyanov-0own6kf",
-      "title": "Дизайнер",
-      "company": "ИП Демьянов",
-      "logo": null,
-      "city": "Karaganda",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-23T00:00:00.000Z",
-      "valid_through": "2026-12-27",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-ip-demyanov-0own6kf",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-too-bbdo-ca-13myjjy",
-      "title": "Графический дизайнер",
-      "company": "ТОО \"ББДО ЦА\"",
+      "id": "dj-intern-ux-ui-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-itimas-0n71q0u",
+      "title": "Стажёр UX/UI-дизайнер",
+      "company": "Товарищество с ограниченной ответственностью ИТИМАС",
       "logo": null,
       "city": "Almaty",
       "region": "Kazakhstan",
       "published_at": "2026-11-23T00:00:00.000Z",
-      "valid_through": "2026-12-27",
+      "valid_through": "2026-12-29",
       "salary": null,
       "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-bbdo-ca-13myjjy",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-ux-ui-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-itimas-0n71q0u",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
         "design"
       ],
       "roles": [
-        "Graphic & brand"
+        "UX/UI & product"
       ]
     },
     {
@@ -5883,6 +6127,98 @@
       ]
     },
     {
+      "id": "dj-intern-graficheskii-dizainer-too-ecpk-it-0m305qz",
+      "title": "Графический дизайнер. Стажер",
+      "company": "ТОО ECPK IT",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-20T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-graficheskii-dizainer-too-ecpk-it-0m305qz",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-ux-ui-dizainer-nekommercheskaya-organizaciya-kazakhstan-literary-society-npio-0mwvtbx",
+      "title": "UI/UX-дизайнер",
+      "company": "НЕКОММЕРЧЕСКАЯ ОРГАНИЗАЦИЯ KAZAKHSTAN LITERARY SOCIETY NPIO",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-20T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-nekommercheskaya-organizaciya-kazakhstan-literary-society-npio-0mwvtbx",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-intern-ux-ui-dizainer-too-ecpk-it-0n6ykiv",
+      "title": "UX/UI-дизайнер. Стажер",
+      "company": "ТОО ECPK IT",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-20T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-ux-ui-dizainer-too-ecpk-it-0n6ykiv",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-dori-digital-1jdcsvy",
+      "title": "Digital-дизайнер",
+      "company": "ТОО DORI DIGITAL",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-20T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-dori-digital-1jdcsvy",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "wwr-tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "title": "Product Designer",
       "company": "Tebra",
@@ -6373,28 +6709,6 @@
       ]
     },
     {
-      "id": "dj-senior-graficheskii-dizainer-1gjgkzk",
-      "title": "Senior дизайнер",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-18T00:00:00.000Z",
-      "valid_through": "2026-12-28",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/senior-graficheskii-dizainer-1gjgkzk",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "tg-workitkz-7911",
       "title": "Middle Go Developer (Almaty)",
       "company": "Andersen Lab",
@@ -6427,6 +6741,30 @@
       "tags": [],
       "url": "https://t.me/designbirzha/7631",
       "source": "Telegram @designbirzha",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-junior-motion-dizainer-ruby-labs-0923ui9",
+      "title": "Junior Motion Designer",
+      "company": "Ruby Labs",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-17T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://designjobs.kz/jobs/junior-motion-dizainer-ruby-labs-0923ui9",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -6606,28 +6944,6 @@
       ]
     },
     {
-      "id": "dj-ux-ui-dizainer-foksforda-1slto49",
-      "title": "UX-редактор",
-      "company": "Фоксфорда",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-15T00:00:00.000Z",
-      "valid_through": "2026-12-07",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-foksforda-1slto49",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9361",
       "title": "Мы в поиске 3D Motion Designer с опытом производства рекламных креативов в GameDev и…",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -6792,54 +7108,6 @@
       "tags": [],
       "url": "https://t.me/designwork_vacansii/9351",
       "source": "Telegram @designwork_vacansii",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ai-dizainer-0ikdgwm",
-      "title": "ИИ Дизайнер",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-13T00:00:00.000Z",
-      "valid_through": "2026-12-28",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ai-dizainer-0ikdgwm",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-rgp-na-phv-respublikanskii-centr-elektronnogo-zdravoohrane-0knj7zx",
-      "title": "IT-дизайнер Управления развития ЕГМИС Департамента медицинских и фармацевтических информационных систем",
-      "company": "РГП на ПХВ \"Республиканский центр электронного здравоохранения\" Министерства здравоохранения Республики Казахстан",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-13T00:00:00.000Z",
-      "valid_through": "2026-12-28",
-      "salary": {
-        "from": 300000,
-        "to": 400000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-rgp-na-phv-respublikanskii-centr-elektronnogo-zdravoohrane-0knj7zx",
-      "source": "designjobs.kz",
-      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -7017,51 +7285,25 @@
       ]
     },
     {
-      "id": "dj-motion-dizainer-186o8gz",
-      "title": "AI Motion Designer / AI Video Creator (Full-time)",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "valid_through": "2026-12-28",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/motion-dizainer-186o8gz",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-motion-dizainer-circle-creative-buro-18ls548",
-      "title": "Motion Designer",
-      "company": "Circle creative buro",
+      "id": "dj-ux-ui-dizainer-too-odd-meter-odd-meter-07ekeb0",
+      "title": "UI/UX дизайнер",
+      "company": "ТОО ODD METER (ОДД МЕТЕР)",
       "logo": null,
       "city": "Almaty",
       "region": "Kazakhstan",
       "published_at": "2026-11-12T00:00:00.000Z",
-      "valid_through": "2026-12-28",
-      "salary": {
-        "from": 500000,
-        "to": 500000,
-        "currency": "KZT"
-      },
+      "valid_through": "2026-12-29",
+      "salary": null,
       "format": "Office",
       "tags": [],
-      "url": "https://designjobs.kz/jobs/motion-dizainer-circle-creative-buro-18ls548",
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-too-odd-meter-odd-meter-07ekeb0",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
         "design"
       ],
       "roles": [
-        "Graphic & brand"
+        "UX/UI & product"
       ]
     },
     {
@@ -7330,6 +7572,28 @@
       ]
     },
     {
+      "id": "dj-middle-ux-ui-dizainer-sgl-one-0tot0hm",
+      "title": "Продуктовый дизайнер UI/UX",
+      "company": "SGL One",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-09T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/middle-ux-ui-dizainer-sgl-one-0tot0hm",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "dj-ux-ui-dizainer-1hxelgf",
       "title": "Продуктовый дизайнер UI/UX",
       "company": "Компания не указана",
@@ -7456,6 +7720,28 @@
       ],
       "roles": [
         "Fullstack"
+      ]
+    },
+    {
+      "id": "dj-middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
+      "title": "Middle UX/UI Designer",
+      "company": "TOO \"Dream Digital\"",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-06T00:00:00.000Z",
+      "valid_through": "2026-12-29",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/middle-ux-ui-dizainer-too-dream-digital-1e18xaa",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
