@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T12:26:25.331Z",
+  "updated_at": "2026-12-16T21:45:22.948Z",
   "live": true,
-  "count": 482,
+  "count": 485,
   "sources": [
     {
       "name": "hh.kz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Telegram @designbirzha",
@@ -141,6 +141,104 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designwork_vacansii-9662",
+      "title": "Графический дизайнер промокампаний для криптобиржи — $300 в месяц",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T17:00:09.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9662",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9661",
+      "title": "Lead Narrative Designer в TOPHOUSE",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T16:00:08.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9661",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9660",
+      "title": "Веб-дизайнер в «Мир трейдинга»",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T15:00:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9660",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "habr-1000170786",
+      "title": "Java-разработчик",
+      "company": "ITK academy",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T14:49:06.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170786",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169635",
+      "title": "AQA Java Engineer (Mobile)",
+      "company": "Юзтех",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/692/196/204/logo/medium_f0b6f2291c7dfa77b70a6d57f5d1ebbe.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T12:27:06.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169635",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": []
+    },
     {
       "id": "habr-1000169525",
       "title": "Golang Tech Lead в Корпоративный портал",
@@ -1596,27 +1694,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/bright-data/jobs/experienced-backend-javascript-developer-worldwide",
-      "title": "Experienced Backend JavaScript Developer - Worldwide",
-      "company": "Bright Data",
-      "logo": "https://cdn-images.himalayas.app/epmrevbudhbyxrncynt2bu2pknaf",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-12T16:52:47.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/bright-data/jobs/experienced-backend-javascript-developer-worldwide?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend",
-        "Backend"
       ]
     },
     {
@@ -3213,26 +3290,6 @@
       ]
     },
     {
-      "id": "habr-1000170786",
-      "title": "Java-разработчик",
-      "company": "ITK academy",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-09T14:49:07.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170786",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "habr-1000170401",
       "title": "Senior PHP Developer",
       "company": "B2B-РТС",
@@ -3745,24 +3802,6 @@
       "roles": [
         "Backend"
       ]
-    },
-    {
-      "id": "habr-1000169635",
-      "title": "AQA Java Engineer (Mobile)",
-      "company": "Юзтех",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/692/196/204/logo/medium_f0b6f2291c7dfa77b70a6d57f5d1ebbe.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-07T12:23:20.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169635",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": []
     },
     {
       "id": "tg-designkziskra-2595",
@@ -4838,6 +4877,26 @@
       ],
       "roles": [
         "UX/UI & product"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/hivex/jobs/python-developer-1783009587",
+      "title": "Python developer",
+      "company": "Hivex",
+      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-02T16:50:18.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/hivex/jobs/python-developer-1783009587?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
       ]
     },
     {
