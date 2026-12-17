@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:50:25.212Z",
+  "updated_at": "2026-12-17T16:38:01.098Z",
   "live": true,
   "count": 485,
   "sources": [
@@ -27,7 +27,7 @@
     {
       "name": "Telegram @itvacancykz",
       "ok": true,
-      "count": 94
+      "count": 95
     },
     {
       "name": "Telegram @itworkkz",
@@ -52,12 +52,12 @@
     {
       "name": "Telegram @designer_ru",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Telegram @designhunters",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "Telegram @designwork_vacansii",
@@ -67,7 +67,7 @@
     {
       "name": "Telegram @designbirzha",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "Telegram @forproducts",
@@ -82,7 +82,7 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 56
+      "count": 54
     },
     {
       "name": "RemoteOK",
@@ -97,7 +97,7 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 102
+      "count": 101
     },
     {
       "name": "We Work Remotely",
@@ -141,6 +141,168 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designer_ru-719",
+      "title": "Снова ищем дизайнеров и закрываем этот ...ый год 😀",
+      "company": "ИЩУ_ДИЗАЙНЕРА",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T16:24:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designer_ru/719",
+      "source": "Telegram @designer_ru",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9671",
+      "title": "Веб-дизайнер в команду продюсера офлайн-бизнесов",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T16:00:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9671",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "habr-1000169769",
+      "title": "Middle/Middle+ Android Developer (ИИ-департамент)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T15:27:37.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169769",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android"
+      ]
+    },
+    {
+      "id": "habr-1000169768",
+      "title": "Middle Android Developer (Умный мониторинг здоровья)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T15:27:37.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169768",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android"
+      ]
+    },
+    {
+      "id": "habr-1000169767",
+      "title": "Технический лидер команды (php)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T15:27:29.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169767",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9670",
+      "title": "Дизайнер-верстальщик детских учебников",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T15:00:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9670",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "tg-itvacancykz-2282",
+      "title": "Techlead backend (7+ лет опыта, удаленка)",
+      "company": "ITvacancy KZ & UZ",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T12:17:51.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/itvacancykz/2282",
+      "source": "Telegram @itvacancykz",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169758",
+      "title": "Team Lead Fullstack-разработчик",
+      "company": "AGIMA",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T11:27:08.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169758",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
     {
       "id": "tg-itvacancykz-2280",
       "title": "Python Developer (Middle + / Senior)",
@@ -219,26 +381,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives",
-      "title": "Motion Designer / Animator - Advertising Creatives",
-      "company": "Numrah",
-      "logo": "https://cdn-images.himalayas.app/9mdn2f8mx4ldpzhvusxbz0rf436u",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-16T21:03:36.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     },
     {
@@ -2804,66 +2946,6 @@
       ]
     },
     {
-      "id": "habr-1000169769",
-      "title": "Middle/Middle+ Android Developer (ИИ-департамент)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-10T15:27:35.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169769",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Android"
-      ]
-    },
-    {
-      "id": "habr-1000169768",
-      "title": "Middle Android Developer (Умный мониторинг здоровья)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-10T15:27:32.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169768",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Android"
-      ]
-    },
-    {
-      "id": "habr-1000169767",
-      "title": "Технический лидер команды (php)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-10T15:27:22.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169767",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9603",
       "title": "Дизайнер маркетинговых материалов и моушн-графики — $500",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -2963,26 +3045,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000169758",
-      "title": "Team Lead Fullstack-разработчик",
-      "company": "AGIMA",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-10T11:27:07.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169758",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
@@ -3640,26 +3702,6 @@
       ]
     },
     {
-      "id": "habr-1000170305",
-      "title": "AI Engineer / Python Developer | LLM Agents & Rag | ",
-      "company": "ДеФакто",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-08T14:03:17.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170305",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designkziskra-2597",
       "title": "ищем дизайнера для социальных сетей!",
       "company": "Дизайн вакансии | Казахстан | Iskra Station",
@@ -3697,26 +3739,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "habr-1000170174",
-      "title": "Frontend разработчик",
-      "company": "Инфраструктурная сервисная компания",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/001/5/logo/medium_23d6fcb94edbd0760f8485ecd16ae565.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-08T09:01:13.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170174",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
       ]
     },
     {
@@ -9960,26 +9982,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "tg-jobkz_1-22979",
-      "title": "ДИЗАЙНЕР -ОПЕРАТОР ПЕЧАТИ (CorelDRAW)",
-      "company": "JobKZ: вакансии / работа в Казахстане",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-18T13:55:31.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://t.me/jobkz_1/22979",
-      "source": "Telegram @jobkz_1",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     },
     {
