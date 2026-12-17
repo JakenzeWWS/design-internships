@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T21:45:22.948Z",
+  "updated_at": "2026-12-17T02:26:09.584Z",
   "live": true,
-  "count": 485,
+  "count": 484,
   "sources": [
     {
       "name": "hh.kz",
@@ -97,7 +97,7 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 101
+      "count": 102
     },
     {
       "name": "We Work Remotely",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 57
+      "count": 55
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,26 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "him-https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives",
+      "title": "Motion Designer / Animator - Advertising Creatives",
+      "company": "Numrah",
+      "logo": "https://cdn-images.himalayas.app/9mdn2f8mx4ldpzhvusxbz0rf436u",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-16T21:03:36.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/numrah/jobs/motion-designer-animator-advertising-creatives?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
     {
       "id": "tg-designwork_vacansii-9662",
       "title": "Графический дизайнер промокампаний для криптобиржи — $300 в месяц",
@@ -6969,28 +6989,6 @@
       ]
     },
     {
-      "id": "dj-veb-dizainer-02obixl",
-      "title": "Дизайнер презентаций, каталогов, Taplink и Tilda",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "valid_through": "2026-12-16",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/veb-dizainer-02obixl",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-senior-ai-dizainer-stada-group-0swg0ih",
       "title": "Специалист по цифровому дизайну и AI-контенту",
       "company": "STADA Group",
@@ -9289,28 +9287,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-monolith-studio-1kigmuq",
-      "title": "Interface designer",
-      "company": "Monolith Studio",
-      "logo": null,
-      "city": "Aktobe",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-02T00:00:00.000Z",
-      "valid_through": "2026-12-16",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-monolith-studio-1kigmuq",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
