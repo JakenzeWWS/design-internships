@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T00:35:59.689Z",
+  "updated_at": "2026-12-18T06:36:58.794Z",
   "live": true,
-  "count": 485,
+  "count": 486,
   "sources": [
     {
       "name": "hh.kz",
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 119
+      "count": 120
     },
     {
       "name": "Telegram @workitkz",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 56
+      "count": 57
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,28 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-itcom_kz-7891",
+      "title": "Всем привет!",
+      "company": "Remarcable.Делает облачную платформу для управления закупкам",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-18T04:16:28.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/itcom_kz/7891",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
     {
       "id": "habr-1000171130",
       "title": "Junior Fullstack разработчик",
@@ -383,6 +405,76 @@
       ],
       "roles": [
         "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-junior-graficheskii-dizainer-too-kopitek-centr-0dauoa9",
+      "title": "Дизайнер",
+      "company": "ТОО \"КопиТек Центр\"",
+      "logo": null,
+      "city": "Kostanay",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "valid_through": "2027-01-08",
+      "salary": {
+        "from": 85000,
+        "to": 250000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-too-kopitek-centr-0dauoa9",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-ux-ui-dizainer-too-arcana-inc-0tvllob",
+      "title": "UX/UI-дизайнер",
+      "company": "ТОО ARCANA INC.",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "valid_through": "2027-01-08",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-too-arcana-inc-0tvllob",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "dj-veb-dizainer-1czoagc",
+      "title": "Веб-дизайнер в команду продюсера офлайн-бизнесов",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "valid_through": "2027-01-08",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/veb-dizainer-1czoagc",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
       ]
     },
     {
@@ -1605,28 +1697,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-dzhulai-oleg-alekseevich-05ls44o",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-too-next-wave-08xkc2u",
-      "title": "Графический дизайнер",
-      "company": "ТОО \"Next Wave\"",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "valid_through": "2027-01-07",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-next-wave-08xkc2u",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -3187,28 +3257,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "tg-itcom_kz-7856",
-      "title": "Всем привет!",
-      "company": "Remarcable.Делает облачную платформу для управления закупкам",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-10T09:19:13.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [
-        "Junior"
-      ],
-      "url": "https://t.me/itcom_kz/7856",
-      "source": "Telegram @itcom_kz",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
@@ -4958,32 +5006,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://designjobs.kz/jobs/motion-dizainer-13d2mub",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-ip-kabeldinova-1ib54d0",
-      "title": "Графический дизайнер",
-      "company": "ИП Кабельдинова",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "valid_through": "2027-01-07",
-      "salary": {
-        "from": 299000,
-        "to": 350000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-kabeldinova-1ib54d0",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
