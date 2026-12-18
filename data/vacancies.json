@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:14:19.921Z",
+  "updated_at": "2026-12-18T00:35:59.689Z",
   "live": true,
   "count": 485,
   "sources": [
@@ -82,7 +82,7 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 54
+      "count": 55
     },
     {
       "name": "RemoteOK",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 57
+      "count": 56
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,28 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000171130",
+      "title": "Junior Fullstack разработчик",
+      "company": "Robotsguild",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/022/8/logo/medium_c4ea04e8cd14d930dc0ad5cb016c001e.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-17T22:19:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://career.habr.com/vacancies/1000171130",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
     {
       "id": "tg-designer_ru-719",
       "title": "Снова ищем дизайнеров и закрываем этот ...ый год 😀",
@@ -7075,28 +7097,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://designjobs.kz/jobs/veb-dizainer-02obixl",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-senior-ai-dizainer-stada-group-0swg0ih",
-      "title": "Специалист по цифровому дизайну и AI-контенту",
-      "company": "STADA Group",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "valid_through": "2026-12-17",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/senior-ai-dizainer-stada-group-0swg0ih",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
