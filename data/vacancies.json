@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:28:46.770Z",
+  "updated_at": "2026-12-19T22:09:28.623Z",
   "live": true,
   "count": 487,
   "sources": [
@@ -97,12 +97,12 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 96
+      "count": 101
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 53
+      "count": 52
     },
     {
       "name": "Working Nomads",
@@ -7484,6 +7484,26 @@
       ]
     },
     {
+      "id": "him-https://himalayas.app/companies/micro1/jobs/graphic-and-editorial-design-expert",
+      "title": "Graphic and Editorial Design Expert",
+      "company": "micro1",
+      "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-11-22T14:20:18.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/micro1/jobs/graphic-and-editorial-design-expert?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "tg-designhunters-7847",
       "title": "Middle+ дизайнер",
       "company": "Design Hunters",
@@ -7952,26 +7972,6 @@
       "url": "https://designjobs.kz/jobs/ux-ui-dizainer-nekommercheskaya-organizaciya-kazakhstan-literary-society-npio-0mwvtbx",
       "source": "designjobs.kz",
       "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
-      "id": "wwr-tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "title": "Product Designer",
-      "company": "Tebra",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T18:31:26.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "We Work Remotely",
       "dirs": [
         "design"
       ],
