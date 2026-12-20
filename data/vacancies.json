@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T00:58:29.016Z",
+  "updated_at": "2026-12-20T06:20:48.013Z",
   "live": true,
-  "count": 483,
+  "count": 482,
   "sources": [
     {
       "name": "hh.kz",
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 52
+      "count": 51
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,26 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000169651",
+      "title": "Scala-разработчик ",
+      "company": "SimbirSoft",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/353/5/logo/medium_49225137efa51e45ae51cd067000e2c1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-20T04:55:29.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169651",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000166751",
       "title": "Ведущий Python-разработчик",
@@ -364,6 +384,32 @@
       ],
       "url": "https://t.me/designwork_vacansii/9682",
       "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-gapanyuk-aleksandr-grigorevich-0yu268o",
+      "title": "Графический дизайнер и фотограф",
+      "company": "ГАПАНЮК АЛЕКСАНДР ГРИГОРЬЕВИЧ",
+      "logo": null,
+      "city": "Pavlodar",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-19T00:00:00.000Z",
+      "valid_through": "2027-01-10",
+      "salary": {
+        "from": 140000,
+        "to": 170000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-gapanyuk-aleksandr-grigorevich-0yu268o",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -2157,32 +2203,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-ip-dzhulai-oleg-alekseevich-05ls44o",
-      "title": "Помощник дизайнера - дизайнер",
-      "company": "ИП ДЖУЛАЙ ОЛЕГ АЛЕКСЕЕВИЧ",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "valid_through": "2027-01-06",
-      "salary": {
-        "from": 150000,
-        "to": 210000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-dzhulai-oleg-alekseevich-05ls44o",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-ux-ui-dizainer-0n6wms3",
       "title": "UX/UI-дизайнер",
       "company": "Компания не указана",
@@ -2428,26 +2448,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000169651",
-      "title": "Scala-разработчик ",
-      "company": "SimbirSoft",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/353/5/logo/medium_49225137efa51e45ae51cd067000e2c1.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-13T04:55:21.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169651",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -6455,6 +6455,28 @@
       ]
     },
     {
+      "id": "dj-motion-dizainer-024961o",
+      "title": "Моушн-дизайнер в Thesis — удалённо",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-27T00:00:00.000Z",
+      "valid_through": "2027-01-10",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/motion-dizainer-024961o",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "dj-graficheskii-dizainer-nura-p-0br4bxf",
       "title": "Графический дизайнер",
       "company": "Нұра П.",
@@ -7850,26 +7872,6 @@
       ]
     },
     {
-      "id": "wwr-postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "title": "Senior Fullstack Engineer, Customer Context",
-      "company": "Postscript",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-20T06:01:27.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
       "id": "dj-intern-graficheskii-dizainer-too-ecpk-it-0m305qz",
       "title": "Графический дизайнер. Стажер",
       "company": "ТОО ECPK IT",
@@ -8490,28 +8492,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-foksforda-1slto49",
-      "title": "UX-редактор",
-      "company": "Фоксфорда",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-15T00:00:00.000Z",
-      "valid_through": "2026-12-29",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-foksforda-1slto49",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
