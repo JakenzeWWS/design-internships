@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T02:04:08.314Z",
+  "updated_at": "2026-12-21T08:54:37.979Z",
   "live": true,
-  "count": 482,
+  "count": 480,
   "sources": [
     {
       "name": "hh.kz",
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 122
+      "count": 123
     },
     {
       "name": "Telegram @workitkz",
@@ -27,7 +27,7 @@
     {
       "name": "Telegram @itvacancykz",
       "ok": true,
-      "count": 92
+      "count": 91
     },
     {
       "name": "Telegram @itworkkz",
@@ -97,12 +97,12 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 91
+      "count": 88
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 52
+      "count": 50
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,87 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000171035",
+      "title": "Golang developer (Внутренний контроль)",
+      "company": "RWB",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/679/1/logo/medium_8fd0371fb7e95437462915129cb3809f.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-21T08:19:50.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000171035",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-itcom_kz-7904",
+      "title": "I am hiring to my team a senior backend engineer.",
+      "company": "IT community 🇵🇸",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-21T07:47:25.000Z",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://t.me/itcom_kz/7904",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-itcom_kz-7903",
+      "title": "14M users and 130+ languages on web, iOS and Android, built around real conversation…",
+      "company": "IT community 🇵🇸",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-21T07:46:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/itcom_kz/7903",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "id": "habr-1000169343",
+      "title": "C#/.NET-разработчик",
+      "company": "ПлеядаТех",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/899/8/logo/medium_32ce90f0d5391530f7e903972722f1d0.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-21T07:11:17.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169343",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "him-https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106",
       "title": "Senior Mobile Engineer",
@@ -377,28 +458,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "him-https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
-      "title": "Junior Full-Stack Developer",
-      "company": "Appetiser Apps",
-      "logo": "https://cdn-images.himalayas.app/lvt4v5tu9lfrqyvdr2sz7nozul6i",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-19T12:40:32.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Junior"
-      ],
-      "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
@@ -2176,26 +2235,6 @@
       ]
     },
     {
-      "id": "habr-1000171035",
-      "title": "Golang developer (Внутренний контроль)",
-      "company": "RWB",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/679/1/logo/medium_8fd0371fb7e95437462915129cb3809f.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T08:19:53.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000171035",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "habr-1000170582",
       "title": "Специалист по бекенд разработке",
       "company": "Autospot",
@@ -2253,26 +2292,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000169343",
-      "title": "C#/.NET-разработчик",
-      "company": "ПлеядаТех",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/899/8/logo/medium_32ce90f0d5391530f7e903972722f1d0.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T07:11:06.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169343",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -7764,46 +7783,6 @@
       ]
     },
     {
-      "id": "wwr-ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "title": "Frontend Engineer",
-      "company": "Ritual",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-21T06:02:45.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "wwr-smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "title": "Software Engineer II - Full Stack (Remote Eligible)",
-      "company": "Smartsheet",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-21T06:02:26.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9404",
       "title": "Ищем дизайнера-декоратора квартир",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -9887,29 +9866,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "tg-workitkz-7848",
-      "title": "Mobile разработчик React Native + Expo (intern/junior)",
-      "company": "Circle",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-22T08:29:01.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [
-        "Internship",
-        "Junior"
-      ],
-      "url": "https://t.me/workitkz/7848",
-      "source": "Telegram @workitkz",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Flutter / cross-platform"
       ]
     },
     {
