@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T01:25:55.467Z",
+  "updated_at": "2026-12-22T08:54:37.815Z",
   "live": true,
-  "count": 478,
+  "count": 470,
   "sources": [
     {
       "name": "hh.kz",
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 123
+      "count": 122
     },
     {
       "name": "Telegram @workitkz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 3
+      "count": 5
     },
     {
       "name": "Telegram @designbirzha",
@@ -92,17 +92,17 @@
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 87
+      "count": 88
     },
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 48
+      "count": 49
     },
     {
       "name": "Working Nomads",
@@ -117,7 +117,7 @@
     {
       "name": "inDrive careers",
       "ok": true,
-      "count": 14
+      "count": 0
     },
     {
       "name": "Wolt careers",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 55
+      "count": 54
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,148 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designwork_vacansii-9709",
+      "title": "Медиахолдинг «Газпром-Медиа» ищет AI Creator / моушн-дизайнера на постоянную работу.",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-22T08:00:05.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9709",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000168358",
+      "title": "Backend-разработчик BItrix/PHP (cтажер)",
+      "company": "ИТ-компания «Лоция»",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T07:27:36.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000168358",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9708",
+      "title": "Агентство мобильного маркетинга «КОДЕВ ЛАБ» ищет Motion Designer для…",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T06:00:11.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Junior"
+      ],
+      "url": "https://t.me/designwork_vacansii/9708",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209",
+      "title": "Frontend Engineer",
+      "company": "micro1",
+      "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T05:20:14.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367",
+      "title": "Full Stack Developer",
+      "company": "micro1",
+      "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T05:20:14.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "wwr-networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Senior PHP Developer, AI-assisted (part-time contract)",
+      "company": "NetworkTigers, Inc.",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T04:09:26.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "jcy-151013",
+      "title": "Distributed Systems Testing Software Engineer, Python / Go",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T02:36:07.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000169258",
       "title": "QAA на Java",
@@ -460,6 +602,28 @@
         "mobile"
       ],
       "roles": []
+    },
+    {
+      "id": "dj-ux-ui-dizainer-chastnaya-kompaniya-pivot-limited-1n6f5db",
+      "title": "UI-UX дизайнер",
+      "company": "Частная компания Pivot Limited",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "valid_through": "2027-01-12",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-chastnaya-kompaniya-pivot-limited-1n6f5db",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
     },
     {
       "id": "habr-1000171100",
@@ -2647,26 +2811,6 @@
       ]
     },
     {
-      "id": "habr-1000168358",
-      "title": "Backend-разработчик BItrix/PHP (cтажер)",
-      "company": "ИТ-компания «Лоция»",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-13T07:27:58.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168358",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9632",
       "title": "Дарья Жукова ищет дизайнера для регулярного оформления обложек выпусков подкаста на…",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -3073,26 +3217,6 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357",
-      "title": "PHP (Laravel) developer",
-      "company": "Hivex",
-      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-11T16:42:15.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "him-https://himalayas.app/companies/hivex/jobs/ai-python-jambonz-or-vapi-developer-3725261180",
       "title": "AI Python (Jambonz or Vapi) developer",
       "company": "Hivex",
@@ -3355,32 +3479,6 @@
       ],
       "url": "https://t.me/designwork_vacansii/9608",
       "source": "Telegram @designwork_vacansii",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-ip-sigmaart-0d4bqmj",
-      "title": "Графический дизайнер и специалист по допечатной подготовке",
-      "company": "ИП СигмаАрт",
-      "logo": null,
-      "city": "Petropavl",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "valid_through": "2027-01-07",
-      "salary": {
-        "from": 110000,
-        "to": 150000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-sigmaart-0d4bqmj",
-      "source": "designjobs.kz",
-      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -4440,32 +4538,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-too-bts-digital-1v95mho",
-      "title": "Ux/Ui Designer",
-      "company": "ТОО \"BTS DIGITAL\"",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "valid_through": "2026-12-29",
-      "salary": {
-        "from": 300000,
-        "to": 400000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-too-bts-digital-1v95mho",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
@@ -7315,27 +7387,6 @@
       ]
     },
     {
-      "id": "co-inDrive-7566",
-      "title": "iOS Engineer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-24T08:06:03.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/eada816c3adb3902750b3ed5f9014838/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "iOS"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9438",
       "title": "Авиасейлс ищет веб-дизайнера в Commerce",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -7455,27 +7506,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "co-inDrive-7565",
-      "title": "Senior iOS Engineer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-23T14:10:04.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/9b23d44c9b851b702384379088397a86/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "iOS"
       ]
     },
     {
@@ -9188,27 +9218,6 @@
       ]
     },
     {
-      "id": "co-inDrive-7531",
-      "title": "Senior Frontend Engineer, Agentic Platform",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-05T13:24:07.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/fdfa139da67a09d60465342e71782ff0/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
       "id": "tg-workitkz-7889",
       "title": "Java Backend Developer (Middle+/Senior)",
       "company": "НАО \"\"Фонд социального медицинского страхования\"\"",
@@ -9492,27 +9501,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "co-inDrive-7518",
-      "title": "Android Engineer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-30T11:20:06.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/b2729b6cb7368f1c33e4c2157cd1e4eb/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Android"
       ]
     },
     {
@@ -9851,27 +9839,6 @@
       ]
     },
     {
-      "id": "co-inDrive-7459",
-      "title": "Platform Engineer (Backend, AI Platform, MLOps)",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-15T15:30:07.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/88d10e6e56beb97d8f91f25daf95f9ee/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "dj-ux-ui-dizainer-01j4t53",
       "title": "UX/UI Designer",
       "company": "Компания не указана",
@@ -9891,153 +9858,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "co-inDrive-7328",
-      "title": "Senior Brand & Product Communication Designer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-08-26T08:38:08.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/dbe74ba8f743aa4bdd17a3acebe6c371/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "co-inDrive-7019",
-      "title": "Staff Backend Engineer (Unit Intercity)",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-06-22T13:48:07.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/ac02f869e4b66d978a283657121ee390/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "co-inDrive-7016",
-      "title": "Senior Backend Engineer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-06-18T13:08:05.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/173406cba868053e1b68a3b2cd3d8b78/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "co-inDrive-6869",
-      "title": "Designer",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-05-28T09:58:09.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/490d12d8f9e2428ce2c050273c0d24d2/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "co-inDrive-6609",
-      "title": "Frontend Engineer (A/B Platform)",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-03-22T17:54:05.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/2eea79b7c7ddb5708bc43cf7cbfe7d0f/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "co-inDrive-6593",
-      "title": "Frontend Engineer (SuperApp)",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-03-19T15:08:04.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/a3016b0c0b17c3c521fc319c6eb66875/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "co-inDrive-6554",
-      "title": "Communications Designer in Product and Web",
-      "company": "inDrive",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-03-16T14:32:37.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://careers.indrive.com/vacancies/c5108ad2baf127362cc7e24b372d6e50/",
-      "source": "inDrive careers",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     }
   ]
