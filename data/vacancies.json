@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:48:04.344Z",
+  "updated_at": "2026-12-22T21:59:01.395Z",
   "live": true,
   "count": 485,
   "sources": [
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 49
+      "count": 50
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,26 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "wwr-lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-22T18:58:07.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "We Work Remotely",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
     {
       "id": "tg-designwork_vacansii-9715",
       "title": "Junior-дизайнер рекламных креативов — 80 000–90 000 ₽",
@@ -1265,26 +1285,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "rmt-2091138",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "logo": "https://remotive.com/job/2091138/logo",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-18T17:17:18.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "source": "Remotive",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
