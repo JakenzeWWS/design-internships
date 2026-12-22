@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:59:49.318Z",
+  "updated_at": "2026-12-22T01:25:55.467Z",
   "live": true,
   "count": 478,
   "sources": [
@@ -141,6 +141,26 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000169258",
+      "title": "QAA на Java",
+      "company": "Top Selection",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/086/9/logo/medium_471913a34c9e1fd546aecd2d816485c8.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-21T20:27:08.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169258",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000171105",
       "title": "AI-first, fullstack разработчик",
@@ -2107,26 +2127,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "habr-1000169258",
-      "title": "QAA на Java",
-      "company": "Top Selection",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/086/9/logo/medium_471913a34c9e1fd546aecd2d816485c8.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T20:27:05.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169258",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
