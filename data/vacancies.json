@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T09:59:45.565Z",
+  "updated_at": "2026-12-23T17:19:29.702Z",
   "live": true,
-  "count": 484,
+  "count": 488,
   "sources": [
     {
       "name": "hh.kz",
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 121
+      "count": 122
     },
     {
       "name": "Telegram @workitkz",
@@ -27,12 +27,12 @@
     {
       "name": "Telegram @itvacancykz",
       "ok": true,
-      "count": 91
+      "count": 90
     },
     {
       "name": "Telegram @itworkkz",
       "ok": true,
-      "count": 41
+      "count": 40
     },
     {
       "name": "Telegram @it_jobs_kz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Telegram @designbirzha",
@@ -82,7 +82,7 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 55
+      "count": 54
     },
     {
       "name": "RemoteOK",
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 47
+      "count": 49
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,224 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000170626",
+      "title": "Backend Tech Lead (Go) | Финтех",
+      "company": "Vital Partners",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T13:27:12.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170626",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169635",
+      "title": "AQA Java Engineer (Mobile)",
+      "company": "Юзтех",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/692/196/204/logo/medium_f0b6f2291c7dfa77b70a6d57f5d1ebbe.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T12:27:11.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169635",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": []
+    },
+    {
+      "id": "habr-1000166673",
+      "title": "Senior/Lead Frontend разработчик (React)",
+      "company": "РОСГОССТРАХ",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/733/004/648/logo/medium_309b8f718ee3ecc10e77153d19241547.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T12:27:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000166673",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "habr-1000164618",
+      "title": "Middle+ Java Backend Developer",
+      "company": "IRLIX",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/007/018/3/logo/medium_a223d337e2d17d88f95133dd0feaaeea.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T12:13:17.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000164618",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-itcom_kz-7923",
+      "title": "UX/UI дизайнер",
+      "company": "IT community 🇵🇸",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-23T11:06:07.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/itcom_kz/7923",
+      "source": "Telegram @itcom_kz",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "tg-itvacancykz-2299",
+      "title": "UX/UI дизайнер",
+      "company": "ITvacancy KZ & UZ",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-23T11:05:26.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/itvacancykz/2299",
+      "source": "Telegram @itvacancykz",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "habr-1000170103",
+      "title": "Golang-разработчик в команду Рекламной платформы",
+      "company": "RWB",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/679/1/logo/medium_8fd0371fb7e95437462915129cb3809f.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T10:50:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170103",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9720",
+      "title": "Game UI/UX Designer в Octo Games",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T10:30:03.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9720",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "habr-1000170599",
+      "title": "Senior AI Engineer (Python / LLM / AI Agents)",
+      "company": "AGIMA",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T10:27:12.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170599",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "wwr-gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "title": "Staff Product Designer, AI Automations and Events",
+      "company": "GitLab",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T10:20:21.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "We Work Remotely",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
+      "id": "wwr-gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "title": "Staff Product Designer, AI Models",
+      "company": "GitLab",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-23T10:00:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "source": "We Work Remotely",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
     {
       "id": "tg-designwork_vacansii-9719",
       "title": "SMM Graphic Designer в международный iGaming-проект — 1 200–1 500 USDT в месяц",
@@ -705,26 +923,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://career.habr.com/vacancies/1000171105",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
-      "id": "habr-1000171023",
-      "title": "Fullstack-разработчик (PHP / Laravel + React)",
-      "company": "TEDDY FOOD",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/029/5/logo/medium_84a5f1880892744b646b42b3bd44b514.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-21T14:36:14.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000171023",
       "source": "Habr Career",
       "dirs": [
         "web"
@@ -2114,24 +2312,6 @@
       ]
     },
     {
-      "id": "habr-1000169635",
-      "title": "AQA Java Engineer (Mobile)",
-      "company": "Юзтех",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/692/196/204/logo/medium_f0b6f2291c7dfa77b70a6d57f5d1ebbe.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-16T12:27:06.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169635",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": []
-    },
-    {
       "id": "habr-1000169525",
       "title": "Golang Tech Lead в Корпоративный портал",
       "company": "RWB",
@@ -2143,26 +2323,6 @@
       "format": "Remote",
       "tags": [],
       "url": "https://career.habr.com/vacancies/1000169525",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170103",
-      "title": "Golang-разработчик в команду Рекламной платформы",
-      "company": "RWB",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/679/1/logo/medium_8fd0371fb7e95437462915129cb3809f.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-16T10:27:05.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170103",
       "source": "Habr Career",
       "dirs": [
         "web"
@@ -2668,26 +2828,6 @@
       ]
     },
     {
-      "id": "habr-1000170626",
-      "title": "Backend Tech Lead (Go) | Финтех",
-      "company": "Vital Partners",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T13:52:41.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170626",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "habr-1000169425",
       "title": "Стажер AI-разработчик (fullstack) - продукты и клиентские проекты",
       "company": "Aveds.ru",
@@ -2707,66 +2847,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "habr-1000170622",
-      "title": "Middle Backend-разработчик (Python/Django)",
-      "company": "Traffic Light",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/005/8/logo/medium_67fa69d6d84a8798319f72a341dc67a9.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T13:26:46.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170622",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170621",
-      "title": "Backend-разработчик (Python/Django)",
-      "company": "Traffic Light",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/010/005/8/logo/medium_67fa69d6d84a8798319f72a341dc67a9.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T13:25:12.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170621",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000170599",
-      "title": "Senior AI Engineer (Python / LLM / AI Agents)",
-      "company": "AGIMA",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T10:38:41.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170599",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
