@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T21:59:49.802Z",
+  "updated_at": "2026-12-24T02:39:49.268Z",
   "live": true,
-  "count": 488,
+  "count": 485,
   "sources": [
     {
       "name": "hh.kz",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 55
+      "count": 52
     },
     {
       "name": "hackathon.kz",
@@ -6370,28 +6370,6 @@
       ]
     },
     {
-      "id": "dj-junior-graficheskii-dizainer-01gnwtj",
-      "title": "дизайнер выставочных стендов",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "valid_through": "2026-12-23",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/junior-graficheskii-dizainer-01gnwtj",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-product-designer-doodocs-ltd-1c29lm7",
       "title": "Product Designer",
       "company": "Doodocs Ltd.",
@@ -6426,50 +6404,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/graficheskii-dizainer-verum-payments-limited-1n69r2d",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-lead-graficheskii-dizainer-too-mobail-telekom-servis-1tvulb9",
-      "title": "Team Lead Design",
-      "company": "ТОО \"Мобайл Телеком - Сервис\"",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "valid_through": "2026-12-23",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/lead-graficheskii-dizainer-too-mobail-telekom-servis-1tvulb9",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-1yjrlfv",
-      "title": "Дизайнер на постоянные проектные задачи — удалённо",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "valid_through": "2026-12-23",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-1yjrlfv",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
