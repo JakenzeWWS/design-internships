@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:31:37.856Z",
+  "updated_at": "2026-12-25T17:46:47.723Z",
   "live": true,
   "count": 493,
   "sources": [
@@ -37,7 +37,7 @@
     {
       "name": "Telegram @it_jobs_kz",
       "ok": true,
-      "count": 21
+      "count": 20
     },
     {
       "name": "Telegram @jobkz_1",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "name": "Telegram @designbirzha",
@@ -82,7 +82,7 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 54
+      "count": 53
     },
     {
       "name": "RemoteOK",
@@ -141,6 +141,66 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "tg-designwork_vacansii-9741",
+      "title": "Дизайнер постов-каруселей и сторис для Instagram",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-25T16:00:02.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9741",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "habr-1000170786",
+      "title": "Java-разработчик",
+      "company": "ITK academy",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-25T14:27:15.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000170786",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000168197",
+      "title": "Go Architect / Solution Architect",
+      "company": "Vital Partners",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-25T13:52:23.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000168197",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000169525",
       "title": "Golang Tech Lead в Корпоративный портал",
@@ -2232,26 +2292,6 @@
       ]
     },
     {
-      "id": "habr-1000168197",
-      "title": "Go Architect / Solution Architect",
-      "company": "Vital Partners",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/005/733/6/logo/medium_79ee34c04994b33f9e32904084e95151.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-18T13:52:17.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168197",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
       "id": "habr-1000171141",
       "title": "Стажёр Python-разработчик FastAPI",
       "company": "CodeScout",
@@ -2731,26 +2771,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "habr-1000170786",
-      "title": "Java-разработчик",
-      "company": "ITK academy",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/378/9/logo/medium_0f7eeedce5e0720336108a3d85bc3d37.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-16T14:49:06.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000170786",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -7674,26 +7694,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000168525",
-      "title": "Principal backend engineer / Python",
-      "company": "YoloPrice",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/678/5/logo/medium_d317cab970ca55105baed97deced83ff.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T10:27:01.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168525",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
