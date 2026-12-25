@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:54:38.521Z",
+  "updated_at": "2026-12-25T03:07:16.958Z",
   "live": true,
   "count": 489,
   "sources": [
@@ -97,7 +97,7 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 90
+      "count": 91
     },
     {
       "name": "We Work Remotely",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 53
+      "count": 52
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,44 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "him-https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel",
+      "title": "Senior Backend Engineer (Laravel) - Bilingual English/Spanish",
+      "company": "Leads Icon",
+      "logo": "https://cdn-images.himalayas.app/yxiwiknow7fc904a5firj0j3g1zj",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-24T21:38:09.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile",
+      "title": "Software Engineer (Mobile)",
+      "company": "Revercorp Nigeria Ltd",
+      "logo": "https://cdn-images.himalayas.app/7lzky13pi1nludfycwe1v0mzeeyx",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-24T16:04:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": []
+    },
     {
       "id": "habr-1000169395",
       "title": "Senior Backend Developer (Go)",
@@ -420,6 +458,54 @@
       "tags": [],
       "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
       "source": "Jobicy",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-zapadno-kazahstanskii-oblastnoi-filial-ao-respublikanskaya-1h0weo6",
+      "title": "Компьютерлік дизайнер жөніндегі жетекші дизайнер",
+      "company": "Западно-Казахстанский областной филиал АО \"Республиканская Телерадиокорпорация \"Казахстан\"",
+      "logo": null,
+      "city": "Oral",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": {
+        "from": 380000,
+        "to": 386000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-zapadno-kazahstanskii-oblastnoi-filial-ao-respublikanskaya-1h0weo6",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-lead-graficheskii-dizainer-almaty-qyzdar-1k5bf07",
+      "title": "Графический дизайнер",
+      "company": "Алматы Қыздар",
+      "logo": null,
+      "city": "Almaty",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/lead-graficheskii-dizainer-almaty-qyzdar-1k5bf07",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -2334,6 +2420,28 @@
       ]
     },
     {
+      "id": "dj-graficheskii-dizainer-ao-respublikanskaya-teleradiokorporaciya-kazahstan-08kvgp8",
+      "title": "Дизайнер по графике дирекции утренне-информационных программ НТК Qazaqstan",
+      "company": "АО \"Республиканская телерадиокорпорация \"Казахстан\"",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ao-respublikanskaya-teleradiokorporaciya-kazahstan-08kvgp8",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "dj-junior-graficheskii-dizainer-too-kopitek-centr-0dauoa9",
       "title": "Дизайнер",
       "company": "ТОО \"КопиТек Центр\"",
@@ -2912,28 +3020,6 @@
       ]
     },
     {
-      "id": "dj-veb-dizainer-mir-1h76kvl",
-      "title": "Веб-дизайнер",
-      "company": "Мир",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "valid_through": "2027-01-06",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/veb-dizainer-mir-1h76kvl",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
       "id": "dj-senior-product-designer-geo-findmykids-0gsoxhn",
       "title": "Senior Product Designer в команду «Гео» FindMyKids",
       "company": "Гео FindMyKids",
@@ -3144,6 +3230,28 @@
       ],
       "roles": [
         "Frontend"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-next-wave-08xkc2u",
+      "title": "Графический дизайнер",
+      "company": "ТОО \"Next Wave\"",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-next-wave-08xkc2u",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -3947,6 +4055,32 @@
       ]
     },
     {
+      "id": "dj-graficheskii-dizainer-ip-sigmaart-0d4bqmj",
+      "title": "Графический дизайнер и специалист по допечатной подготовке",
+      "company": "ИП СигмаАрт",
+      "logo": null,
+      "city": "Petropavl",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": {
+        "from": 110000,
+        "to": 150000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-sigmaart-0d4bqmj",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
       "id": "wwr-dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Backend Product Software Engineer",
       "company": "Dropbox",
@@ -4327,28 +4461,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/middle-brend-dizainer-elena-k-10oy11c",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-3d-dizainer-too-ag-vision-kz-1jbpe19",
-      "title": "IT-дизайнер (3D моделирование – 3D Дженералист)",
-      "company": "ТОО \"AG Vision Kz\"",
-      "logo": null,
-      "city": "Талдыкорган",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "valid_through": "2027-01-01",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/3d-dizainer-too-ag-vision-kz-1jbpe19",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -4919,6 +5031,28 @@
       "format": "Remote",
       "tags": [],
       "url": "https://designjobs.kz/jobs/motion-dizainer-sonderads-11ogqkw",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-too-epam-solutions-1kwc7s3",
+      "title": "ведущий IT-дизайнер",
+      "company": "ТОО \"EPAM Solutions\"",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "valid_through": "2027-01-15",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-epam-solutions-1kwc7s3",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -5855,28 +5989,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-higgsfield-ai-1rxz1al",
-      "title": "Visual Designer",
-      "company": "Higgsfield AI",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "valid_through": "2026-12-25",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-higgsfield-ai-1rxz1al",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-product-designer-kolesa-group-1susjb1",
       "title": "Product Designer",
       "company": "Kolesa Group",
@@ -6031,28 +6143,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/graficheskii-dizainer-too-comrun-0qzvipa",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-senior-motion-dizainer-0wtlb7c",
-      "title": "Senior AI Video Creator / Motion Designer — Ultra Luxury",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "valid_through": "2026-12-24",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/senior-motion-dizainer-0wtlb7c",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -7098,54 +7188,6 @@
       ]
     },
     {
-      "id": "dj-motion-dizainer-024961o",
-      "title": "Моушн-дизайнер в Thesis — удалённо",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "valid_through": "2027-01-10",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/motion-dizainer-024961o",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-nura-p-0br4bxf",
-      "title": "Графический дизайнер",
-      "company": "Нұра П.",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "valid_through": "2026-12-31",
-      "salary": {
-        "from": 200000,
-        "to": 500000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-nura-p-0br4bxf",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9470",
       "title": "Junior Creative / Graphic Designer — Display Traffic & Performance Ads",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -7384,50 +7426,6 @@
       ]
     },
     {
-      "id": "dj-middle-graficheskii-dizainer-erzhan-k-0gqca63",
-      "title": "Графический дизайнер",
-      "company": "Ержан К.",
-      "logo": null,
-      "city": "Atyrau",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "valid_through": "2027-01-01",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/middle-graficheskii-dizainer-erzhan-k-0gqca63",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-ux-ui-dizainer-aml-academy-0li2kk2",
-      "title": "UI/UX-дизайнер",
-      "company": "AML ACADEMY",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "valid_through": "2027-01-09",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-aml-academy-0li2kk2",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
       "id": "dj-intern-ux-ui-dizainer-too-it-analytics-1ad8vr4",
       "title": "UI/UX-дизайнер (стажёр)",
       "company": "ТОО IT Analytics",
@@ -7452,23 +7450,25 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/hivex/jobs/c-developer-5324365700",
-      "title": "C# developer",
-      "company": "Hivex",
-      "logo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-25T16:49:17.000Z",
+      "id": "dj-ux-ui-dizainer-aml-academy-0li2kk2",
+      "title": "UI/UX-дизайнер",
+      "company": "AML ACADEMY",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "valid_through": "2027-01-09",
       "salary": null,
-      "format": "Remote",
+      "format": "Office",
       "tags": [],
-      "url": "https://himalayas.app/companies/hivex/jobs/c-developer-5324365700?utm_source=api",
-      "source": "Himalayas",
+      "url": "https://designjobs.kz/jobs/ux-ui-dizainer-aml-academy-0li2kk2",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
-        "web"
+        "design"
       ],
       "roles": [
-        "Backend"
+        "UX/UI & product"
       ]
     },
     {
