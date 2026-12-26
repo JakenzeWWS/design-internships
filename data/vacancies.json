@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T22:55:27.015Z",
+  "updated_at": "2026-12-26T03:03:28.073Z",
   "live": true,
-  "count": 494,
+  "count": 492,
   "sources": [
     {
       "name": "hh.kz",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 53
+      "count": 51
     },
     {
       "name": "hackathon.kz",
@@ -6087,28 +6087,6 @@
       ]
     },
     {
-      "id": "dj-motion-dizainer-13d2mub",
-      "title": "Motion Designer / Video Post-Production Designer",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "valid_through": "2026-12-25",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/motion-dizainer-13d2mub",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-product-designer-kolesa-group-1susjb1",
       "title": "Product Designer",
       "company": "Kolesa Group",
@@ -7774,30 +7752,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "dj-intern-ux-ui-dizainer-too-alempay-alempei-0fksnuw",
-      "title": "Стажёр UX/UI-дизайнер",
-      "company": "ТОО ALEMPAY (АЛЕМПЭЙ)",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-25T00:00:00.000Z",
-      "valid_through": "2026-12-29",
-      "salary": null,
-      "format": "Office",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://designjobs.kz/jobs/intern-ux-ui-dizainer-too-alempay-alempei-0fksnuw",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
       ]
     },
     {
