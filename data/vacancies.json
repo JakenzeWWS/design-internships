@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:47:44.799Z",
+  "updated_at": "2026-12-27T23:53:42.322Z",
   "live": true,
   "count": 481,
   "sources": [
@@ -141,6 +141,26 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000171100",
+      "title": "Go-разработчик",
+      "company": "Top Selection",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/086/9/logo/medium_471913a34c9e1fd546aecd2d816485c8.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-27T22:40:16.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000171100",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000170526",
       "title": "Java Developer",
@@ -2044,26 +2064,6 @@
         "mobile"
       ],
       "roles": []
-    },
-    {
-      "id": "habr-1000171100",
-      "title": "Go-разработчик",
-      "company": "Top Selection",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/086/9/logo/medium_471913a34c9e1fd546aecd2d816485c8.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-20T22:40:26.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000171100",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
     },
     {
       "id": "wwr-garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
