@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:53:42.322Z",
+  "updated_at": "2026-12-28T06:30:27.772Z",
   "live": true,
   "count": 481,
   "sources": [
@@ -17,7 +17,7 @@
     {
       "name": "Telegram @itcom_kz",
       "ok": true,
-      "count": 122
+      "count": 123
     },
     {
       "name": "Telegram @workitkz",
@@ -126,7 +126,8 @@
     },
     {
       "name": "designjobs.kz",
-      "ok": true,
+      "ok": false,
+      "note": "temporarily unavailable",
       "count": 44
     },
     {
