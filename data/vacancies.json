@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T01:55:14.582Z",
+  "updated_at": "2026-12-29T09:35:05.471Z",
   "live": true,
-  "count": 477,
+  "count": 476,
   "sources": [
     {
       "name": "hh.kz",
@@ -62,7 +62,7 @@
     {
       "name": "Telegram @designwork_vacansii",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "Telegram @designbirzha",
@@ -82,7 +82,7 @@
     {
       "name": "Habr Career",
       "ok": true,
-      "count": 51
+      "count": 50
     },
     {
       "name": "RemoteOK",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "name": "hackathon.kz",
@@ -141,6 +141,86 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000171156",
+      "title": "Fullstack Разработчик с опытом BPMSoft",
+      "company": "Extyl",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/783/6/logo/medium_c1ca371fd48be5f414a06814bd2b7f74.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-29T08:54:45.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000171156",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "habr-1000168358",
+      "title": "Backend-разработчик BItrix/PHP (cтажер)",
+      "company": "ИТ-компания «Лоция»",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-29T07:28:04.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000168358",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "tg-designwork_vacansii-9766",
+      "title": "В команду D&D-шоу ищут дизайнера обложек для выпусков на YouTube.",
+      "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-29T06:00:03.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://t.me/designwork_vacansii/9766",
+      "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "him-https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "title": "Frontend Developer",
+      "company": "Yestonite LTD",
+      "logo": "https://cdn-images.himalayas.app/sutizgh9wlx7kec156xr1gfq7f44",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-28T22:55:53.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
+      "source": "Himalayas",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
     {
       "id": "him-https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
       "title": "Backend Developer",
@@ -180,26 +260,6 @@
       "roles": []
     },
     {
-      "id": "him-https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
-      "title": "Frontend Developer",
-      "company": "Yestonite LTD",
-      "logo": "https://cdn-images.himalayas.app/sutizgh9wlx7kec156xr1gfq7f44",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-28T22:55:53.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
       "id": "habr-1000169258",
       "title": "QAA на Java",
       "company": "Top Selection",
@@ -237,26 +297,6 @@
       ],
       "roles": [
         "Fullstack"
-      ]
-    },
-    {
-      "id": "habr-1000166751",
-      "title": "Ведущий Python-разработчик",
-      "company": "Лига Цифровой Экономики",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/006/110/9/logo/medium_816709d84d40b7407c91289045bc7d2a.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-28T14:27:03.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000166751",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -440,6 +480,28 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-3d-dizainer-too-2gis-turkistan-1oqqigo",
+      "title": "IT-дизайнер (3D моделирование – 3D Дженералист)",
+      "company": "ТОО \"2GIS-Turkistan\"",
+      "logo": null,
+      "city": "Turkistan",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "valid_through": "2027-01-19",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/3d-dizainer-too-2gis-turkistan-1oqqigo",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -1407,28 +1469,6 @@
       ]
     },
     {
-      "id": "dj-lead-graficheskii-dizainer-almaty-qyzdar-1k5bf07",
-      "title": "Графический дизайнер",
-      "company": "Алматы Қыздар",
-      "logo": null,
-      "city": "Almaty",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-24T00:00:00.000Z",
-      "valid_through": "2027-01-15",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/lead-graficheskii-dizainer-almaty-qyzdar-1k5bf07",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "habr-1000170626",
       "title": "Backend Tech Lead (Go) | Финтех",
       "company": "Vital Partners",
@@ -1747,6 +1787,30 @@
       ]
     },
     {
+      "id": "dj-intern-veb-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-cyberpack-061zrx9",
+      "title": "Web Designer (стажёр)",
+      "company": "Товарищество с ограниченной ответственностью CYBERPACK",
+      "logo": null,
+      "city": "Astana",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "valid_through": "2027-01-19",
+      "salary": null,
+      "format": "Office",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://designjobs.kz/jobs/intern-veb-dizainer-tovarischestvo-s-ogranichennoi-otvetstvennostyu-cyberpack-061zrx9",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "UX/UI & product"
+      ]
+    },
+    {
       "id": "dj-graficheskii-dizainer-1il7quf",
       "title": "Ты дизайнер с опытом, но без стабильных заказов?",
       "company": "Компания не указана",
@@ -1975,26 +2039,6 @@
       ]
     },
     {
-      "id": "habr-1000171156",
-      "title": "Fullstack Разработчик с опытом BPMSoft",
-      "company": "Extyl",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/783/6/logo/medium_c1ca371fd48be5f414a06814bd2b7f74.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-22T08:54:44.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000171156",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9709",
       "title": "Медиахолдинг «Газпром-Медиа» ищет AI Creator / моушн-дизайнера на постоянную работу.",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -2012,26 +2056,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "habr-1000168358",
-      "title": "Backend-разработчик BItrix/PHP (cтажер)",
-      "company": "ИТ-компания «Лоция»",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/008/003/5/logo/medium_143d6a25cf35969705921fbd915ff6d1.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-22T07:27:36.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000168358",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -3405,26 +3429,6 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/clera/jobs/senior-front-end-engineer",
-      "title": "Senior Front-end Engineer",
-      "company": "Clera",
-      "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-14T00:11:18.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/clera/jobs/senior-front-end-engineer?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
       "id": "dj-ux-ui-dizainer-0n6wms3",
       "title": "UX/UI-дизайнер",
       "company": "Компания не указана",
@@ -4237,6 +4241,32 @@
       ],
       "url": "https://t.me/designwork_vacansii/9608",
       "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-graficheskii-dizainer-ip-sigmaart-0d4bqmj",
+      "title": "Графический дизайнер и специалист по допечатной подготовке",
+      "company": "ИП СигмаАрт",
+      "logo": null,
+      "city": "Petropavl",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "valid_through": "2027-01-19",
+      "salary": {
+        "from": 110000,
+        "to": 150000,
+        "currency": "KZT"
+      },
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-sigmaart-0d4bqmj",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -6752,28 +6782,6 @@
       "format": "Office",
       "tags": [],
       "url": "https://designjobs.kz/jobs/graficheskii-dizainer-verum-payments-limited-1n69r2d",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
-      "id": "dj-graficheskii-dizainer-1yjrlfv",
-      "title": "Дизайнер на постоянные проектные задачи — удалённо",
-      "company": "Компания не указана",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "valid_through": "2027-01-14",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-1yjrlfv",
       "source": "designjobs.kz",
       "evergreen": true,
       "dirs": [
@@ -9704,28 +9712,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "tg-workitkz-7872",
-      "title": "Java Developer Junior+",
-      "company": "BelesAI",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-10-30T04:29:04.000Z",
-      "salary": null,
-      "format": "Office",
-      "tags": [
-        "Junior"
-      ],
-      "url": "https://t.me/workitkz/7872",
-      "source": "Telegram @workitkz",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
