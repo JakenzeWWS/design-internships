@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:54:32.401Z",
+  "updated_at": "2026-12-31T18:46:08.620Z",
   "live": true,
   "count": 470,
   "sources": [
@@ -92,7 +92,7 @@
     {
       "name": "Jobicy",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Himalayas",
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 41
+      "count": 40
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,106 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000169769",
+      "title": "Middle/Middle+ Android Developer (ИИ-департамент)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-31T15:27:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169769",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android"
+      ]
+    },
+    {
+      "id": "habr-1000169768",
+      "title": "Middle Android Developer (Умный мониторинг здоровья)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-31T15:27:42.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169768",
+      "source": "Habr Career",
+      "dirs": [
+        "mobile"
+      ],
+      "roles": [
+        "Android"
+      ]
+    },
+    {
+      "id": "habr-1000169767",
+      "title": "Технический лидер команды (php)",
+      "company": "СберЗдоровье",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-31T15:27:26.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169767",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
+    {
+      "id": "habr-1000169758",
+      "title": "Team Lead Fullstack-разработчик",
+      "company": "AGIMA",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-31T11:27:07.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://career.habr.com/vacancies/1000169758",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Fullstack"
+      ]
+    },
+    {
+      "id": "jcy-173786",
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2026-12-31T09:07:13.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+      "source": "Jobicy",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000171125",
       "title": "Design Lead",
@@ -1595,86 +1695,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000169769",
-      "title": "Middle/Middle+ Android Developer (ИИ-департамент)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-24T15:27:38.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169769",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Android"
-      ]
-    },
-    {
-      "id": "habr-1000169768",
-      "title": "Middle Android Developer (Умный мониторинг здоровья)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-24T15:27:38.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169768",
-      "source": "Habr Career",
-      "dirs": [
-        "mobile"
-      ],
-      "roles": [
-        "Android"
-      ]
-    },
-    {
-      "id": "habr-1000169767",
-      "title": "Технический лидер команды (php)",
-      "company": "СберЗдоровье",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/004/701/7/logo/medium_aa05390e6fb12ea4e132cfac5d6759cf.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-24T15:27:27.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169767",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
-      ]
-    },
-    {
-      "id": "habr-1000169758",
-      "title": "Team Lead Fullstack-разработчик",
-      "company": "AGIMA",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/237/090/865/logo/medium_fca3a1ead348136a0f9972b9b75bbba2.png",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-24T11:27:12.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://career.habr.com/vacancies/1000169758",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Fullstack"
       ]
     },
     {
@@ -6343,26 +6363,6 @@
       ],
       "roles": [
         "Graphic & brand"
-      ]
-    },
-    {
-      "id": "wwr-gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-      "company": "GitLab",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-01T18:32:52.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "source": "We Work Remotely",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
