@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T00:35:35.007Z",
+  "updated_at": "2027-01-01T08:19:11.389Z",
   "live": true,
-  "count": 468,
+  "count": 467,
   "sources": [
     {
       "name": "hh.kz",
@@ -97,7 +97,7 @@
     {
       "name": "Himalayas",
       "ok": true,
-      "count": 80
+      "count": 79
     },
     {
       "name": "We Work Remotely",
@@ -127,7 +127,7 @@
     {
       "name": "designjobs.kz",
       "ok": true,
-      "count": 48
+      "count": 49
     },
     {
       "name": "hackathon.kz",
@@ -254,6 +254,28 @@
       "tags": [],
       "url": "https://career.habr.com/vacancies/1000171125",
       "source": "Habr Career",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-junior-3d-dizainer-ip-imanalieva-0wjsbc6",
+      "title": "IT-дизайнер (3D моделирование – 3D Дженералист)",
+      "company": "ИП Иманалиева",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "valid_through": "2027-01-22",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/junior-3d-dizainer-ip-imanalieva-0wjsbc6",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -2841,28 +2863,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-ao-respublikanskaya-teleradiokorporaciya-kazahstan-08kvgp8",
-      "title": "Дизайнер по графике дирекции утренне-информационных программ НТК Qazaqstan",
-      "company": "АО \"Республиканская телерадиокорпорация \"Казахстан\"",
-      "logo": null,
-      "city": "Astana",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "valid_through": "2027-01-21",
-      "salary": null,
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ao-respublikanskaya-teleradiokorporaciya-kazahstan-08kvgp8",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "dj-junior-graficheskii-dizainer-too-kopitek-centr-0dauoa9",
       "title": "Дизайнер",
       "company": "ТОО \"КопиТек Центр\"",
@@ -4350,32 +4350,6 @@
       ]
     },
     {
-      "id": "dj-graficheskii-dizainer-ip-sigmaart-0d4bqmj",
-      "title": "Графический дизайнер и специалист по допечатной подготовке",
-      "company": "ИП СигмаАрт",
-      "logo": null,
-      "city": "Petropavl",
-      "region": "Kazakhstan",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "valid_through": "2027-01-19",
-      "salary": {
-        "from": 110000,
-        "to": 150000,
-        "currency": "KZT"
-      },
-      "format": "Office",
-      "tags": [],
-      "url": "https://designjobs.kz/jobs/graficheskii-dizainer-ip-sigmaart-0d4bqmj",
-      "source": "designjobs.kz",
-      "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "wwr-dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "title": "Senior Backend Product Software Engineer",
       "company": "Dropbox",
@@ -4918,6 +4892,28 @@
       "tags": [],
       "url": "https://t.me/designwork_vacansii/9585",
       "source": "Telegram @designwork_vacansii",
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
+      ]
+    },
+    {
+      "id": "dj-brend-dizainer-1u36iqr",
+      "title": "Дизайнер инфографики для маркетплейсов в бренд развивающих игрушек",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "valid_through": "2027-01-22",
+      "salary": null,
+      "format": "Remote",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/brend-dizainer-1u36iqr",
+      "source": "designjobs.kz",
+      "evergreen": true,
       "dirs": [
         "design"
       ],
@@ -8233,26 +8229,6 @@
       ]
     },
     {
-      "id": "him-https://himalayas.app/companies/religiate-interactive-brand-consulting-pvt-ltd/jobs/senior-graphic-designer",
-      "title": "Senior Graphic Designer",
-      "company": "Religiate Interactive Brand Consulting Pvt Ltd",
-      "logo": "https://cdn-images.himalayas.app/p2jtrhvne21rbhavuv8ucsvg9gpu",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-11-19T16:59:17.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://himalayas.app/companies/religiate-interactive-brand-consulting-pvt-ltd/jobs/senior-graphic-designer?utm_source=api",
-      "source": "Himalayas",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
-      ]
-    },
-    {
       "id": "tg-designwork_vacansii-9393",
       "title": "Product Designer (Middle+ / Senior)",
       "company": "ВАКАНСИИ ДЛЯ ДИЗАЙНЕРА | РАБОТА",
@@ -8452,6 +8428,28 @@
       ],
       "roles": [
         "Backend"
+      ]
+    },
+    {
+      "id": "dj-senior-graficheskii-dizainer-1gjgkzk",
+      "title": "Senior дизайнер",
+      "company": "Компания не указана",
+      "logo": null,
+      "city": "",
+      "region": "Kazakhstan",
+      "published_at": "2026-11-18T00:00:00.000Z",
+      "valid_through": "2027-01-22",
+      "salary": null,
+      "format": "Office",
+      "tags": [],
+      "url": "https://designjobs.kz/jobs/senior-graficheskii-dizainer-1gjgkzk",
+      "source": "designjobs.kz",
+      "evergreen": true,
+      "dirs": [
+        "design"
+      ],
+      "roles": [
+        "Graphic & brand"
       ]
     },
     {
@@ -9482,26 +9480,6 @@
       ],
       "roles": [
         "Backend"
-      ]
-    },
-    {
-      "id": "tg-itcom_kz-7585",
-      "title": "Ищу Amazon Graphic Designer 🚀",
-      "company": "IT community 🇵🇸",
-      "logo": null,
-      "city": "",
-      "region": "Kazakhstan",
-      "published_at": "2026-11-02T07:24:49.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://t.me/itcom_kz/7585",
-      "source": "Telegram @itcom_kz",
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "Graphic & brand"
       ]
     },
     {
