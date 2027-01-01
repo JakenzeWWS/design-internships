@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T16:48:50.650Z",
+  "updated_at": "2027-01-01T22:47:19.175Z",
   "live": true,
-  "count": 465,
+  "count": 464,
   "sources": [
     {
       "name": "hh.kz",
@@ -102,7 +102,7 @@
     {
       "name": "We Work Remotely",
       "ok": true,
-      "count": 40
+      "count": 39
     },
     {
       "name": "Working Nomads",
@@ -141,6 +141,50 @@
     }
   ],
   "vacancies": [
+    {
+      "id": "habr-1000162215",
+      "title": "Стажер Frontend-разработчик (React)",
+      "company": "PREAX",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2027-01-01T18:22:50.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://career.habr.com/vacancies/1000162215",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Frontend"
+      ]
+    },
+    {
+      "id": "habr-1000162491",
+      "title": "Стажер Backend-разработчик (Laravel)",
+      "company": "PREAX",
+      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
+      "city": "",
+      "region": "Remote",
+      "published_at": "2027-01-01T18:22:50.000Z",
+      "salary": null,
+      "format": "Remote",
+      "tags": [
+        "Internship"
+      ],
+      "url": "https://career.habr.com/vacancies/1000162491",
+      "source": "Habr Career",
+      "dirs": [
+        "web"
+      ],
+      "roles": [
+        "Backend"
+      ]
+    },
     {
       "id": "habr-1000170786",
       "title": "Java-разработчик",
@@ -1489,50 +1533,6 @@
       ],
       "roles": [
         "UX/UI & product"
-      ]
-    },
-    {
-      "id": "habr-1000162215",
-      "title": "Стажер Frontend-разработчик (React)",
-      "company": "PREAX",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-25T18:22:52.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://career.habr.com/vacancies/1000162215",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Frontend"
-      ]
-    },
-    {
-      "id": "habr-1000162491",
-      "title": "Стажер Backend-разработчик (Laravel)",
-      "company": "PREAX",
-      "logo": "https://habrastorage.org/getpro/moikrug/uploads/company/100/009/629/1/logo/medium_8aadbaaa9e64101ed40f42697cbd7820.jpg",
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-25T18:22:50.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [
-        "Internship"
-      ],
-      "url": "https://career.habr.com/vacancies/1000162491",
-      "source": "Habr Career",
-      "dirs": [
-        "web"
-      ],
-      "roles": [
-        "Backend"
       ]
     },
     {
@@ -6170,26 +6170,6 @@
       "url": "https://designjobs.kz/jobs/product-designer-kolesa-group-1susjb1",
       "source": "designjobs.kz",
       "evergreen": true,
-      "dirs": [
-        "design"
-      ],
-      "roles": [
-        "UX/UI & product"
-      ]
-    },
-    {
-      "id": "wwr-pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "title": "Sr. Product Designer - Measurement, Data, & AI",
-      "company": "Pinterest",
-      "logo": null,
-      "city": "",
-      "region": "Remote",
-      "published_at": "2026-12-02T18:32:58.000Z",
-      "salary": null,
-      "format": "Remote",
-      "tags": [],
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "source": "We Work Remotely",
       "dirs": [
         "design"
       ],
